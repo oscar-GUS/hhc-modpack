@@ -401,8 +401,8 @@ hash = "057566672cb750b28ffa294482c7e52f05047cad4d103dd6c6397df153b7ceb5"
 metafile = true
 
 [[files]]
-file = "mods/hhcteclas-1.24.0.jar"
-hash = "8a16dc65a7c9943f3d2f17c81738691b315aa0455e4a164555e968c4881a071b"
+file = "mods/hhcteclas-1.25.0.jar"
+hash = "2dd1368bb6beb0a5870393e2a8fee72ada82e8e09287fb387b74549b092d4819"
 
 [[files]]
 file = "mods/immediatelyfast-fabric-1-8-7-1-21-4.pw.toml"
