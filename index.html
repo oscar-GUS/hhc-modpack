@@ -11,6 +11,7 @@
   h1 { color: #dca628; font-size: 28px; margin: 0 0 8px; }
   a.boton { display: inline-block; margin: 16px 0 24px; padding: 12px 22px; background: #dca628; color: #0e0c14;
             font-weight: 700; text-decoration: none; border-radius: 6px; }
+  main a:not(.boton) { color: #dca628; }
   ol li { margin-bottom: 10px; }
   code { background: #1d1a26; padding: 1px 6px; border-radius: 4px; }
   .nota { color: #8a8a8a; font-size: 15px; }
@@ -19,14 +20,15 @@
 <body>
 <main>
   <h1>HHC</h1>
-  <p>La instancia del juego para MultiMC o Prism Launcher. Se instala una vez y se actualiza sola cada vez que le das a Jugar.</p>
-  <a class="boton" href="HHC.zip">Descargar HHC.zip</a>
+  <p>El juego para el launcher de Modrinth. Se instala una vez y después se actualiza solo.</p>
+  <a class="boton" href="HHC.mrpack">Descargar HHC.mrpack</a>
   <ol>
-    <li>Abre MultiMC o Prism Launcher y pulsa <b>Añadir instancia</b> → <b>Importar</b>.</li>
-    <li>Elige el <code>HHC.zip</code> que has descargado (o pega este enlace).</li>
-    <li>Dale a <b>Jugar</b>. La primera vez baja todos los mods; tarda un poco.</li>
+    <li>Instala el launcher de Modrinth desde <a href="https://modrinth.com/app">modrinth.com/app</a> y entra con tu cuenta de Minecraft.</li>
+    <li>Pulsa el <b>+</b> de la izquierda, elige <b>From File</b> y abre el <code>HHC.mrpack</code> que has descargado.</li>
+    <li>En los ajustes de la instancia, en la parte de memoria, ponle <b>6 GB</b>. Si tu ordenador tiene 8 GB en total, ponle 4.</li>
+    <li>Dale a <b>Play</b>.</li>
   </ol>
-  <p class="nota">Cuando haya cambios, al darle a Jugar sale una ventana pequeña que baja solo lo nuevo. No hace falta hacer nada más.</p>
+  <p class="nota">Cuando haya novedades, el menú del juego te avisa y las descarga. Cierra el juego, dale otra vez a Play y ya están puestas. Tus teclas, tus ajustes y los mods que hayas añadido no se tocan.</p>
 </main>
 </body>
 </html>

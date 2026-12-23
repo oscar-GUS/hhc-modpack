@@ -42,7 +42,7 @@ preserve = true
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "dc995263aa044aa377191f3261be818bf7087f9f6c86e8df57e81776c735b56c"
+hash = "4857bc692c9d906a7b61315e487ca8239c3c6356d296a512c13fe32084a3668a"
 preserve = true
 
 [[files]]
@@ -179,7 +179,7 @@ hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "bce354f0e1fc7fe1562473368ab6fc07485bd76caf62c435a3acc5b08c006ca3"
+hash = "3a0cd8e2ca66e6fe06d89d57fc71fd75f4b5650e9844aed7b3e2633fd2fa9b18"
 
 [[files]]
 file = "config/fancymenu/slideshows/hhc/images/01.jpg"
@@ -223,7 +223,7 @@ hash = "6954379d658fdf496f162792a3244f0f08635858ed4b0553a718a7ef63b8a620"
 
 [[files]]
 file = "config/fancymenu/user_variables.db"
-hash = "a04b297cce3868b5ca7aa89f85ff288cc52c71d2db81f9f492f48853ff4b058d"
+hash = "c4892875fe69e464cbea5c9a3946b4244ba2ad565f41fbc9ed2673ece645e03e"
 
 [[files]]
 file = "config/ferritecore.mixin.properties"
@@ -234,6 +234,10 @@ preserve = true
 file = "config/forgeconfigapiport.toml"
 hash = "40dbe5b348f89b8ded62bcdfe32807ffc3e78fa8e0f81607a739580019fe5450"
 preserve = true
+
+[[files]]
+file = "config/hhc-menu.properties"
+hash = "6cfbc4618b8fd343675d87bd97d50da53121876913198c58697eac379a20d1df"
 
 [[files]]
 file = "config/immediatelyfast.json"
@@ -396,13 +400,20 @@ hash = "b846b910277f0f4a74c2668e1bb723239ea6b857e99241940c31c42eeb212d2c"
 metafile = true
 
 [[files]]
-file = "mods/hhchud-0-3-1.pw.toml"
-hash = "057566672cb750b28ffa294482c7e52f05047cad4d103dd6c6397df153b7ceb5"
-metafile = true
+file = "mods/hhcactualizador-1.0.0.jar"
+hash = "657f6f7875b7f54794b84eff272d3486695fad17f6b5e86538447cf1c0dd1ea6"
 
 [[files]]
-file = "mods/hhcteclas-1.25.0.jar"
-hash = "2dd1368bb6beb0a5870393e2a8fee72ada82e8e09287fb387b74549b092d4819"
+file = "mods/hhccine-1.3.0.jar"
+hash = "2f4fcc795eb3a03bd1ffb7b3f1d9ab49df97460ed0bac886967fc95ca9a931e7"
+
+[[files]]
+file = "mods/hhchud-0.25.8.jar"
+hash = "c3f3bd327734fba10a32de0d996609ba3513621b40a62a1028cef19a7fe75ca7"
+
+[[files]]
+file = "mods/hhcteclas-1.61.0.jar"
+hash = "8aa6807634895cce5e44d9ff21c8674a32a25197dabeb27fb48adc3afae68278"
 
 [[files]]
 file = "mods/immediatelyfast-fabric-1-8-7-1-21-4.pw.toml"
@@ -442,6 +453,10 @@ metafile = true
 file = "mods/modmenu-13-0-4.pw.toml"
 hash = "ad6e8e4b69b05e2b0278f72cadbd77a6cfe7fa124e6582be23055ccb582ff9cd"
 metafile = true
+
+[[files]]
+file = "mods/nia-1.0.0-1.21.4.jar"
+hash = "1d5290b1e500f0b618bfa30ec30a2f5d1e58af2650d737c3908471ae5c232ed8"
 
 [[files]]
 file = "mods/nuit-fabric-1-0-0-beta-1-mc1-21-4.pw.toml"
@@ -484,5 +499,5 @@ metafile = true
 
 [[files]]
 file = "servers.dat"
-hash = "4492e6d3e8ff4316371a0e78a27807cf02cfc8fd46e156a92f78aae376e7535b"
+hash = "3a6cf58e48ef8ea0b76b6bc93d6052a2f3239f89ef6f70227b5d16571bb742a2"
 preserve = true

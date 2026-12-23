@@ -1,0 +1,744 @@
+{
+ "formato": 1,
+ "version": 10,
+ "minecraft": "1.21.4",
+ "fabric": "0.19.3",
+ "ficheros": [
+  {
+   "ruta": "config/ReactiveMusic.json5",
+   "sha512": "08fc3cc88b6bdbb49559bc74139c686cad3af184b0cd8075ed6267e96708bc04f10272fa690e71bd54dfc12b256bb0765a8c00b715a6ed449d085c1953351463",
+   "tam": 343,
+   "url": "config/ReactiveMusic.json5",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/ambientsounds-client.json",
+   "sha512": "a74fa412a0f814ad6104b2c0b16661d6793928e21f768c4e84963eaa78423005a271d4865c4dbe87ae1ed2c567fd7d3f3088c87134bb1417536e523d38bb41c3",
+   "tam": 4099,
+   "url": "config/ambientsounds-client.json",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/bobby.conf",
+   "sha512": "ed0c7c0f57aed67676877eba16c73ed0b8ca4c8621da9f73b799f4decb863abbf3d138d3a5d11e230b1c6e35e1775f2c6a845b4bc53e32824b078958f7774b52",
+   "tam": 1984,
+   "url": "config/bobby.conf",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/c2me.toml",
+   "sha512": "65691126dd673fedfa9622b4e7183e996f61977a43a5bbc42b8a1be973332f04cb02e45c93c461fd379e6aa99814719817f7622b23a33e23c549d1db451e4363",
+   "tam": 8546,
+   "url": "config/c2me.toml",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/darkness.json",
+   "sha512": "2fa1cd34230d18c22b4e81fd8176e756e21510adc3700900ac420a9f09ab53e36ef1e6205881490b15bc79853a4c2b5646e11513cc736833dbae32952283a29e",
+   "tam": 284,
+   "url": "config/darkness.json",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/entity_model_features.json",
+   "sha512": "cc8dd9de047ba2846e669b54f49d733050ffbfaf60436ecbe65409d332c2d58bca9d5e926236ee115e4d4fd49686f40f989d6e2031b3278509c8a59439f4294d",
+   "tam": 1258,
+   "url": "config/entity_model_features.json",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/entity_texture_features.json",
+   "sha512": "ae8b4d5895386605c6eff329ca2e4f71e237792d7e51e97b767cb20222d14d07a430d1adcfad9867d54ce2be923330bd5c3c1d7f361670043614d9f40c1a7f76",
+   "tam": 1454,
+   "url": "config/entity_texture_features.json",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/entityculling.json",
+   "sha512": "4ec9e69b2a81ec56e68680ca8f9536c18b50565b6ea4fd40f66cab50ea34bc7be7be55d21cd506c481cd7a0a56e37f1a562cf488ecaeabe71f937576635552df",
+   "tam": 2248,
+   "url": "config/entityculling.json",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/fabric/indigo-renderer.properties",
+   "sha512": "a306b92c63211c2c4bb0bbeada687e8413454fa448618cd9fa49a711919c456e52e1ca47fb08b5bb46f2162a43f7f22a8a72d6210ef512d803a7ed41b66c2b23",
+   "tam": 290,
+   "url": "config/fabric/indigo-renderer.properties",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/anillo.png",
+   "sha512": "2fdcbb43fb55836b26ae9ff9f921fa2d38204a1b97608b19f0c6e866b36e5b7b358b1add2fe55f1e7c51d6e335ffa5e49b4d0209e58b349a9e6d9f25ba00ede9",
+   "tam": 33338,
+   "url": "config/fancymenu/assets/hhc/anillo.png"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/aureola.png",
+   "sha512": "2ab18e547092dc63e1c67ea2e3f997837d293be2f371cd151454df1606c5082b355de7b72246c78215cf7f83f8c7aa646473ef8898ef99fda5d62b0b19a839ef",
+   "tam": 50678,
+   "url": "config/fancymenu/assets/hhc/aureola.png"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/bt_entrar_a_hhc.png",
+   "sha512": "12f2e400ed9f94dbb8558495ff2fb8eec8b7298483621883e3a03fe18583d4106ae298b7d13edda17a2ad9b9265ecda7592d431130438684ae44e7d0b6d5a9c6",
+   "tam": 5894,
+   "url": "config/fancymenu/assets/hhc/bt_entrar_a_hhc.png"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/bt_entrar_a_hhc_hover.png",
+   "sha512": "fb0d84180718b16dfc02ffbd45e157b0c1d7a18cb998b71908b200a7be5b68a57761c204e8f46c19b7f1c5b4a21eb3704a9dc4f29bf937fa12abdf60242e2077",
+   "tam": 5952,
+   "url": "config/fancymenu/assets/hhc/bt_entrar_a_hhc_hover.png"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/bt_multijugador.png",
+   "sha512": "1310ba7d935d3bef7306345a74e5d674a90798b947101c0a8e770a1d147bc758bf30e4bd969d32b19981a3cb9d376687270f112e288acf893a822d0d7edace2d",
+   "tam": 6186,
+   "url": "config/fancymenu/assets/hhc/bt_multijugador.png"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/bt_multijugador_hover.png",
+   "sha512": "c47f071be2fc15b3d4034c12a464efdb2e4ce56e0e28077af10a027fd7d3f1b8665012b8ba97858288a45826ef29fa794d4901ea2f352cf90df9dcb4060bfe69",
+   "tam": 6277,
+   "url": "config/fancymenu/assets/hhc/bt_multijugador_hover.png"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/bt_opciones.png",
+   "sha512": "7e1c594bb677e2561b206f5f9e59559523a0ba0b4f5c1ebb8532cd0a77c68a8e97c853148e782e0b0a54c0ba8f47fedb8f08622ccd7be0c9cf4699494fac2c51",
+   "tam": 4745,
+   "url": "config/fancymenu/assets/hhc/bt_opciones.png"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/bt_opciones_hover.png",
+   "sha512": "c665cbe6e4a231492f28659946f431f944615521901f58ea02a8edacf316da43dfa0f93be6a2564fa1ba613904d671c7579d7006b52780ca7caddc98bc271b9f",
+   "tam": 4872,
+   "url": "config/fancymenu/assets/hhc/bt_opciones_hover.png"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/bt_salir.png",
+   "sha512": "3fec9b1d2eb9677f693766d62109f1b68f60b5f73f01a4da6ed7696a45a9fa7fcaeadbbd5da4f410d67b087838846aecb8a547b1aac2d0ec2493f43619c2c6a1",
+   "tam": 3105,
+   "url": "config/fancymenu/assets/hhc/bt_salir.png"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/bt_salir_hover.png",
+   "sha512": "8a347a4234a53cbed3b1545930aa58cefc8d8bc9f1e3512c65f373c6db27b4bb94ab2d40e9af2af4e58ea6f90dafc2212270698f6378cfb7a45e1ac16710bd1d",
+   "tam": 3187,
+   "url": "config/fancymenu/assets/hhc/bt_salir_hover.png"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/dathost.png",
+   "sha512": "a2c96ea82485f554962de6c7c3358b3f2cea01f289417661aede78424496ca10952df7051ed4069683beeaafa7ef7d2e86d9356dccb70aa36606cf5f884ee197",
+   "tam": 4797,
+   "url": "config/fancymenu/assets/hhc/dathost.png"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/dathost_hover.png",
+   "sha512": "9969ea054993607cee0ea35a9de0a29eaa2dc75c36c8d7485a5bd0696741e7d7adc8d63b16effa4be17c6e1a9724420891516e52d6cf819b5abc25ac336af124",
+   "tam": 4954,
+   "url": "config/fancymenu/assets/hhc/dathost_hover.png"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/logo.png",
+   "sha512": "819750be7fc2ba64095cee975870e864d2b0fbcd562436d39e40eabe07b6d8f1c9fd9032574b02161c2a4759665d21c5578c5c0e1d7e55f4250dc45f7904920e",
+   "tam": 12350,
+   "url": "config/fancymenu/assets/hhc/logo.png"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/mota.png",
+   "sha512": "47b6dd8560292b7dac3c52d5f6765fd0213ff11608c4c5abbc2bcd74933a41c2c9c602d5710d35d5f3efe2609ae6d954f935dbd2ba7e52a56fd125db6f74aaf7",
+   "tam": 317,
+   "url": "config/fancymenu/assets/hhc/mota.png"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/patrocinio.png",
+   "sha512": "5adc849dcddf2dcfc75fe655ac0e53a7c939534946f1d69cffb09fad05d880ced8a131d5a266fd787f1fe60161af444c2b7950f6b444f20a2df3d73da5a52fed",
+   "tam": 1369,
+   "url": "config/fancymenu/assets/hhc/patrocinio.png"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/snd_ambiente.ogg",
+   "sha512": "49eab9f91b57807363357ff5244390ba3628d1d67521a2547a91b77a3bf73b700696dda6af2b8b6ff098a9f4e4428f69d9b8c8dddbdf9ebd4a351adbf461718a",
+   "tam": 473542,
+   "url": "config/fancymenu/assets/hhc/snd_ambiente.ogg"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/snd_aparicion.ogg",
+   "sha512": "771353e1c016c888b47a68e6cee22b471850fea45272346a32b1ebc8d99e1f9dc714308955d93125048c78cc81123c80d00ed78ff39ff5efcb85e0cb715708e5",
+   "tam": 66819,
+   "url": "config/fancymenu/assets/hhc/snd_aparicion.ogg"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/snd_boton1.ogg",
+   "sha512": "7e75542ce44974065e34e68e2afaf7c56de7e8b99683f4940aa0b47df981dbbadd5837bf636a86daea9aa0c9792d7004f99741ac97028f56ef4006856c8fb656",
+   "tam": 7174,
+   "url": "config/fancymenu/assets/hhc/snd_boton1.ogg"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/snd_boton2.ogg",
+   "sha512": "01c4c8aea025dad8ee6210c87091da0a0413beca8db3b74829b5088dffe6ad2f6bd2d2bc12d607adbc6d6a4dfd8052819fcea13ba90372980e566d54826cf408",
+   "tam": 7788,
+   "url": "config/fancymenu/assets/hhc/snd_boton2.ogg"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/snd_boton3.ogg",
+   "sha512": "f5d9f2dddd904bb6f9b5e1db5292516af7b4caf81c7dbecc45c09f739af963bd641144ab1972dc0f02573a6663ce989ca0859168cdb8b9ab21316b36bbf25bcb",
+   "tam": 7118,
+   "url": "config/fancymenu/assets/hhc/snd_boton3.ogg"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/snd_boton4.ogg",
+   "sha512": "42b2853162d671d0f745849330f7cb2fd88d8c5d5250985f54285e62c323fa6e90f98a93247a267dc5477acfa4ce0cb8fed3e2b90cf3250cbbb93db0a0380626",
+   "tam": 8220,
+   "url": "config/fancymenu/assets/hhc/snd_boton4.ogg"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/snd_clic.ogg",
+   "sha512": "2c9d48b3e53f3a6397b0722aa26d082dc35ab7c05a26adfbdd1fe63a9ae219e34f51d8175304587e23ff17f87d48b2b63fda323312a62272fb93a517295a4d80",
+   "tam": 7051,
+   "url": "config/fancymenu/assets/hhc/snd_clic.ogg"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/snd_hover.ogg",
+   "sha512": "dd24a4943195d5ff82235d57bfa398b5dc62882869e4f03d1f071c443e87d9bdce33e0d0e78ee7dd0386c047df45b27e2223dbd8c5c5d5e2a4f4e1cc47bd23f9",
+   "tam": 8163,
+   "url": "config/fancymenu/assets/hhc/snd_hover.ogg"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/snd_sello.ogg",
+   "sha512": "5d5d3158d21122a036d3768a0a25b94c214fa0c55161be34516714223a0b5cd33cab3132d16b0c6d18dff204d9bc731fead33feb78e8b64afeab83906e6b75a8",
+   "tam": 20933,
+   "url": "config/fancymenu/assets/hhc/snd_sello.ogg"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/snd_titulo.ogg",
+   "sha512": "a8cf2e83235c970feb681b1fa75cd1779f5c7ede0e09846f93ad1e5156777eb3f05e072fc25ccb4f721946bc9ab8245430daac104fb4ce1026dd4347f9306cf9",
+   "tam": 31595,
+   "url": "config/fancymenu/assets/hhc/snd_titulo.ogg"
+  },
+  {
+   "ruta": "config/fancymenu/assets/hhc/titulo.png",
+   "sha512": "8b3a4b7efafbf3304b020162d7606e29a7b52f14ae4cff7994da573e7aa307ddd51d2f07f2068bddf1972dcdd8ad1beffba391469575a555458e4bfaee880b7b",
+   "tam": 25531,
+   "url": "config/fancymenu/assets/hhc/titulo.png"
+  },
+  {
+   "ruta": "config/fancymenu/audio_element_controller_metas.json",
+   "sha512": "3b401595376d7a1ec81a86296410721fd61c4cc193ea6666a5d33017a0a4541bd6eb1b2bf82e00a8e86f3c167fdd08485e3e9b163698f807be4e01a460ab3625",
+   "tam": 10702,
+   "url": "config/fancymenu/audio_element_controller_metas.json"
+  },
+  {
+   "ruta": "config/fancymenu/custom_gui_screens.txt",
+   "sha512": "c9a0b424ae50982066dc7a1dee0ac802a5983811cf49efad12bfcbc2aea7a79b844b77f9ad8ed954e419f6c05082025dba1d54233ca59a9a661e7635913ca717",
+   "tam": 51,
+   "url": "config/fancymenu/custom_gui_screens.txt"
+  },
+  {
+   "ruta": "config/fancymenu/customizablemenus.txt",
+   "sha512": "aec8a6fdfc39c4565fa4b6781cd77941af6f4a42a8a47425e53b9d25d5c7b40f3a6980988b6ad79b774dec23d75e83c4dd235f5639ba0208e6aae140da3109bc",
+   "tam": 55,
+   "url": "config/fancymenu/customizablemenus.txt"
+  },
+  {
+   "ruta": "config/fancymenu/customization/hhc_menu_principal.txt",
+   "sha512": "fd8f4ec050d02ccd938bce8656c54e3549b6099816766c21ddd9fb38dd266fc967a4d7357a0efa037d1df1529ad971261272e7a3056e6eaee74af93944946341",
+   "tam": 364579,
+   "url": "config/fancymenu/customization/hhc_menu_principal.txt"
+  },
+  {
+   "ruta": "config/fancymenu/customization/universal_layout.txt",
+   "sha512": "cbc3cfdcb38c6aefec45aaa0d364173e48ccdbf566d46cafcfb0afbfac788a63e28e0b62fdd84b88deac31696c4437fc1deebd00f558ba1fd2c68b5fb81412bc",
+   "tam": 8889,
+   "url": "config/fancymenu/customization/universal_layout.txt"
+  },
+  {
+   "ruta": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget",
+   "sha512": "152d0e816fe14cb2f2006822a739385d7dfe59b369eb45befd7c243d18bd4ab4c2c8cb7a499588c83de22c95d5130e3711c50dfcece098e52d8faaa94e839167",
+   "tam": 197,
+   "url": "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
+  },
+  {
+   "ruta": "config/fancymenu/legacy_checklist.txt",
+   "sha512": "c50fc96f5bb6d4f6927bdc8ca29862e0e536fd32688557d54d1e81d492c5fca67de4c96b96decb462a4d47aa663f9edb2df4f2a44f0829914e7ea1e6aba00f34",
+   "tam": 42,
+   "url": "config/fancymenu/legacy_checklist.txt"
+  },
+  {
+   "ruta": "config/fancymenu/options.txt",
+   "sha512": "c6d5aac4dab72c3d68f5ba4105d6734a81c344434e41023b8d3c04bda1ef83846bd61a19fef7e7415876aa5265694c70e189514a90f1e43f95cf36eff1801ab2",
+   "tam": 2040,
+   "url": "config/fancymenu/options.txt"
+  },
+  {
+   "ruta": "config/fancymenu/slideshows/hhc/images/01.jpg",
+   "sha512": "53f236f62f99ead0b4cacca88dc414d05d83e6e4ba6c5025977a3a9cc417d8a83dec35783701f6e9b629ab59c9e4e9c8bdeb98b10a91b7bc855da7f964a1740c",
+   "tam": 514137,
+   "url": "config/fancymenu/slideshows/hhc/images/01.jpg"
+  },
+  {
+   "ruta": "config/fancymenu/slideshows/hhc/images/02.jpg",
+   "sha512": "a92c0f1fc5027cfbc3c5f823d3c4f8ff3522641226f142f818cfcc6a900352e01e381b73cdf81c714887391595adba2c2e19836ac68dad192c644c1fc27f9ff7",
+   "tam": 485289,
+   "url": "config/fancymenu/slideshows/hhc/images/02.jpg"
+  },
+  {
+   "ruta": "config/fancymenu/slideshows/hhc/images/03.jpg",
+   "sha512": "92196919e725fbe653acfeda1c49f74c864373eba7548b33a4ee33681497d10e5bc69ea05dd81ef244a471f463df987b9140b9d85ecab7ec41c6edf377ba9930",
+   "tam": 336409,
+   "url": "config/fancymenu/slideshows/hhc/images/03.jpg"
+  },
+  {
+   "ruta": "config/fancymenu/slideshows/hhc/images/04.jpg",
+   "sha512": "76a3ab7be441c144863d4e92d0413eed40b4935559e964f9636a0525a31be120acbc06c1afe4badc0926b8335f0b04f43f54dcfa241552ef0f5084295ef34d85",
+   "tam": 416091,
+   "url": "config/fancymenu/slideshows/hhc/images/04.jpg"
+  },
+  {
+   "ruta": "config/fancymenu/slideshows/hhc/images/05.jpg",
+   "sha512": "b2181c96904bb3e45de40aca95e5ee5d671dd1a47223b4eb206fab9c15e05976cfd4a16ae45f3695de0908ced1a100115942fe62e9f85270bf8f2a1cda599c70",
+   "tam": 299223,
+   "url": "config/fancymenu/slideshows/hhc/images/05.jpg"
+  },
+  {
+   "ruta": "config/fancymenu/slideshows/hhc/images/06.jpg",
+   "sha512": "3cd9ec4e80c8bb1cf9efdc3834e4c2e4303a8820c90526d5f79551dcd464d164ae268832b50edbc2aec4f91105a263182dbb25e317cb95d684b0318373896f3f",
+   "tam": 225130,
+   "url": "config/fancymenu/slideshows/hhc/images/06.jpg"
+  },
+  {
+   "ruta": "config/fancymenu/slideshows/hhc/images/07.jpg",
+   "sha512": "1730a41500efbb846e6227c3c7ad3e980dff53f84add95733e3b3e4f78236245d08b483bc6df6dc4c2c8059394ba674567227e5a31af7509ed351e7aa138ad81",
+   "tam": 462154,
+   "url": "config/fancymenu/slideshows/hhc/images/07.jpg"
+  },
+  {
+   "ruta": "config/fancymenu/slideshows/hhc/properties.txt",
+   "sha512": "d24a882c123b29bfe79b26cdb102d01f03d122139d52a9e815f30c757f36d12d9ee912b660153895b2e86116623a2d8082a008f78751aa54c8123b9f2518acdf",
+   "tam": 104,
+   "url": "config/fancymenu/slideshows/hhc/properties.txt"
+  },
+  {
+   "ruta": "config/fancymenu/ui_themes/dark.json",
+   "sha512": "7e0931ea659bc1b344553a5e8680bc9c3ee83e40f2ae8ff0bbfc03de07410581593d50e9543ad005fba21abe40306d051b9e7fafde42f23e81be54728edf9568",
+   "tam": 4133,
+   "url": "config/fancymenu/ui_themes/dark.json"
+  },
+  {
+   "ruta": "config/fancymenu/ui_themes/light.json",
+   "sha512": "7d2583009234dbeaed22e187dc2cf7ed41d15808a8a5f7a10449a829f4643bd302bd9fa2b665f095e8205f1e023bc403d8aeec0edb5069e616b11f7815178d70",
+   "tam": 4135,
+   "url": "config/fancymenu/ui_themes/light.json"
+  },
+  {
+   "ruta": "config/fancymenu/user_variables.db",
+   "sha512": "812b744bfd126238d7b654de7d4b4f1c4456acbef5b479471c4eedfdb816bce5859642877fd7a6b36e45416e3f2ee728ce2cef12f715ca28768660bee203f087",
+   "tam": 96,
+   "url": "config/fancymenu/user_variables.db"
+  },
+  {
+   "ruta": "config/ferritecore.mixin.properties",
+   "sha512": "a618a304abc3227cf57eaa4e51ff0a04b09b68b98eaa280254e2ee6e82e0943ed2c2926918b429fd92a982812bd5faa41de9e58fa46f5ba1764d6eb237f1e0cb",
+   "tam": 1615,
+   "url": "config/ferritecore.mixin.properties",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/forgeconfigapiport.toml",
+   "sha512": "b31acd7715ef1e2eeab488fd15ca7fbfd831724a39f843f9e7f235153ba5137bc8e82aaf04cec3c47d65f4c370dae6204f371cbc926ea1bac0a6040033028792",
+   "tam": 523,
+   "url": "config/forgeconfigapiport.toml",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/hhc-menu.properties",
+   "sha512": "5f9053b0fcb300f6457a5f8c400fb706b0c9212e426061f02a920fa888c32ff6876d1ba5cbde3c0e0bb10ba04730c364ebf39687300a6aee5eddf1ca9af59b01",
+   "tam": 161,
+   "url": "config/hhc-menu.properties"
+  },
+  {
+   "ruta": "config/immediatelyfast.json",
+   "sha512": "b2e4c22100d3990d8d887a7b10459f2fe380adc691e3fa5c29d4afe71092430054a7fdef463c1615ced5ea5849deddce32bda213f572692edc13722b8a215a90",
+   "tam": 1114,
+   "url": "config/immediatelyfast.json",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/iris-excluded.json",
+   "sha512": "a18eb1b4aa4664969acdbc278fecdb547b072445cfccc7524455d40a20c46fee7f34d9dc58dedf8cb238cd4c120a56cb821b9117ad1a51a53a416b587d9fb348",
+   "tam": 31,
+   "url": "config/iris-excluded.json",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/konkrete/locals/de_de.local",
+   "sha512": "79fca5cf675fa7b430239f6b897e3e3738fdc1c97361b7cf236fb7dcbfe1ad3d1430464b024700c32e59260d956e034689d1b4b72c903394182ed5e372ebdd89",
+   "tam": 369,
+   "url": "config/konkrete/locals/de_de.local",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/konkrete/locals/en_us.local",
+   "sha512": "f684b5cb888186b1b85c1e8d87f51627995887f902c518379fb48e5dafea3d992a0794355c40f1be86cc0e8a135620d28a64ac64ebea727556f070458b261533",
+   "tam": 426,
+   "url": "config/konkrete/locals/en_us.local",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/konkrete/locals/pl_pl.local",
+   "sha512": "aee981c1389848f2038d05aa50211e5def7c2147f6ce075d1ddd2613a995c145885558450dac85494cf910926983da141378b7920803dbdeb07424f7fc67196b",
+   "tam": 313,
+   "url": "config/konkrete/locals/pl_pl.local",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/konkrete/locals/pt_br.local",
+   "sha512": "f22b0feb64aeb7d3647e7b44dfbfc3092e7d950fe533677e56c479a8ea47818d5bab52cc14f4f9727a0659369a1654c161eeb599907f2789b580e007fcc3af2b",
+   "tam": 322,
+   "url": "config/konkrete/locals/pt_br.local",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/lambdynlights.toml",
+   "sha512": "ffc589f79d77f31cd232ea4a6a5bb3ac8ed8521cd072380c46768e05150a83f0f00fc9643574a5239a1f95a32bdf91971e7fbe11015751c2ecc46423d3867fff",
+   "tam": 4458,
+   "url": "config/lambdynlights.toml",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/modernfix-mixins.properties",
+   "sha512": "4c9ed7f3d4fea41e7a1aa04ea85b9752bf3b5a6b50f2e639193f8fad7ddb6b49c55ef76fb44cc81d22f6c88387b1bb80f2dda85444c5cf7c7743b85515ead57e",
+   "tam": 3525,
+   "url": "config/modernfix-mixins.properties",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/modmenu.json",
+   "sha512": "c0c195bf01a1007fd0fc9e62cd2a8bca7661d60bde99aac2ab6bef0af59907440210abca9853780bcf50c6c62919a0ce4b1f55e3362241b9e6ed8c0d82ab68d2",
+   "tam": 840,
+   "url": "config/modmenu.json",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/nuit-config.json",
+   "sha512": "1593bf79f78a60df00150443268bdaa4f29a1b27953efeb33136170bfede4b7fb0ff02d793b2f1ab250d7c9828d75b2b42c355a3d2b214de9d2fd2d0a7739a7c",
+   "tam": 168,
+   "url": "config/nuit-config.json",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/nvidium-config.json",
+   "sha512": "5012980d8652e2fb8ff16b7d9c5d6b3c9ee81802c6ff84e8c4bbaf8bab45010e65aa7bfb8cdf1a93b6a3826d280621371e5b3f25448b710042a1d6762a1f3222",
+   "tam": 363,
+   "url": "config/nvidium-config.json",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/skyboxify.json",
+   "sha512": "36c7f4ab8e78a9df05bc3ac937d5b1151538ae973ce7ef6d7204c7ce72a1f4c3e02c32bdd197ae8d80d59e0a4dfe1dd5ed75ad96d668dd42ed9747bf006c0eb7",
+   "tam": 125,
+   "url": "config/skyboxify.json",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/sodium-mixins.properties",
+   "sha512": "6acd2f3e4956788d0abd2bd941c5bcb3003b63c58eeedb3db727e5abfd37f036e49e7b97310bd37b9d3c29e2adbcbb3e5109af0482842f704a64a409a59bb437",
+   "tam": 258,
+   "url": "config/sodium-mixins.properties",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/sound_physics_remastered/allowed_sounds.properties",
+   "sha512": "16ef1700ba59e7f288d2bfd6075fb39a929565388000b44aa630688e4420f66e1c04d2d98ea126c77bc0b7393eeee72ccbdda2779064ed303c40c431723e487e",
+   "tam": 67407,
+   "url": "config/sound_physics_remastered/allowed_sounds.properties",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/sound_physics_remastered/occlusion.properties",
+   "sha512": "f36a4406261736f4051d586d0193aec1cf6c854ee67d9562cdeae42e9a0a9f1bf148214efe05d92862a068b08991a06ef2e192d1ffe089d2cbb7ba4e57bf6896",
+   "tam": 4831,
+   "url": "config/sound_physics_remastered/occlusion.properties",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/sound_physics_remastered/reflectivity.properties",
+   "sha512": "6a696b41cdcc5242ceea47d6db0afcacf3fbc994dc1e40aa95ceaa54a0a74317aa68eb4dfd5f3597f23786a6e8442621301f1ce75298baaebe647cd66d58290d",
+   "tam": 5611,
+   "url": "config/sound_physics_remastered/reflectivity.properties",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/sound_physics_remastered/soundphysics.properties",
+   "sha512": "f55ce9b3611c851697397a9249c754598bfb1effbc95ecf8d37342ecc0d79550a2d533c220b96f3f7dec568b1f19a1c5bdf0bd6d1d0ac3ab21e3ad7f6c98a41d",
+   "tam": 5105,
+   "url": "config/sound_physics_remastered/soundphysics.properties",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/transition.json",
+   "sha512": "5a6cd1e9fb12a87ebf415c26ea086aa03da9d05e31366514eda23eab19b7eb96709eb25c7e0cb16de5e77555bed58abb68d88ce4dd4c6e44d67a0abd97dc98ac",
+   "tam": 97,
+   "url": "config/transition.json",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/trender.json",
+   "sha512": "cea3e69c7848e74fbacd78f0c663c0ce8c03e9a9725c9ff5b9850325c59552fdbf9624a1c89c606a3de365d04199c6a01e6e1ce4052a050836d935d6f958cf61",
+   "tam": 47,
+   "url": "config/trender.json",
+   "una_vez": true
+  },
+  {
+   "ruta": "config/yacl.json5",
+   "sha512": "9c0887731d03d4f3debca1e4820dec95c303c3d261f2869019e20fa4ff96945c9908e41ef39110062a392fc98e2f28de86b178b73293a7ee7056a533e4089cae",
+   "tam": 250,
+   "url": "config/yacl.json5",
+   "una_vez": true
+  },
+  {
+   "ruta": "mods/AmbientSounds_FABRIC_v6.1.3_mc1.21.4.jar",
+   "sha512": "23594e92fa0fc092a380d5a9c46aaf44cdb666881e3f8418fa02cf2d1850c2326d03cdae683c8354572ba274bff253b5e6206a76f39425ec03f641c81e03aebb",
+   "tam": 83888885,
+   "url": "https://cdn.modrinth.com/data/fM515JnW/versions/qqQs6YzG/AmbientSounds_FABRIC_v6.1.3_mc1.21.4.jar",
+   "id": "ambientsounds"
+  },
+  {
+   "ruta": "mods/CreativeCore_FABRIC_v2.12.35_mc1.21.4.jar",
+   "sha512": "24431c494a91c633fc1099192830e22dba203fa3ba2a309155895c38d22776ddd72021b6fba0c435c538b2f0568ae8ba7571e8041855639c7a76689c0d1c537b",
+   "tam": 1201558,
+   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/ixu9AXyq/CreativeCore_FABRIC_v2.12.35_mc1.21.4.jar",
+   "id": "creativecore"
+  },
+  {
+   "ruta": "mods/ForgeConfigAPIPort-v21.4.3-1.21.4-Fabric.jar",
+   "sha512": "3ed7728d93e245ca4dca7afc466524c3cab6ed779250ea989ef47aca3f71be8750e6aeebab67c9f7e016153f471c5440db4a48dd278911a0aa367a2692ccb914",
+   "tam": 644183,
+   "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/SSKF75hc/ForgeConfigAPIPort-v21.4.3-1.21.4-Fabric.jar",
+   "id": "forgeconfigapiport"
+  },
+  {
+   "ruta": "mods/ImmediatelyFast-Fabric-1.8.7+1.21.4.jar",
+   "sha512": "d87936711818545a92b932897a0dd9f3e692470ce9acf3e576b4989bf5c8f8579833b762aa2394f8f05e16b8a613fde666897cd88adccdd29e529d31eb3f8a66",
+   "tam": 332486,
+   "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/gF6yVXr9/ImmediatelyFast-Fabric-1.8.7%2B1.21.4.jar",
+   "id": "immediatelyfast"
+  },
+  {
+   "ruta": "mods/bobby-5.2.6+mc1.21.4.jar",
+   "sha512": "078ad65ae85a13d34d1f96637977d6e84593a4e60e2984ad4f1bb487e62be20a0fb06f7970f4cf6937835e2e098a3ce1034b2730542065e8308e4ec91993c9ac",
+   "tam": 867333,
+   "url": "https://cdn.modrinth.com/data/M08ruV16/versions/9cevkjj6/bobby-5.2.6%2Bmc1.21.4.jar",
+   "id": "bobby"
+  },
+  {
+   "ruta": "mods/c2me-fabric-mc1.21.4-0.3.1.3.0.jar",
+   "sha512": "f944bf4319cfa6fb645d0cbe807b82c74784f44ef7ac75273efa161be4625aa80390ec8cf32a232c0ebce0d0cb23b090979019d93e7550771de56d09d920dd13",
+   "tam": 4661246,
+   "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/EzvMx6b2/c2me-fabric-mc1.21.4-0.3.1.3.0.jar",
+   "id": "c2me"
+  },
+  {
+   "ruta": "mods/cloth-config-17.0.144-fabric.jar",
+   "sha512": "ecc59da51149250284b0752475c7b328e0b0325888948391597afc638d6e67fa436297af12d2067376de0098ffa6ca86aa3b8d6011356c179222404c701c6345",
+   "tam": 1152857,
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/TJ6o2sr4/cloth-config-17.0.144-fabric.jar",
+   "id": "cloth-config"
+  },
+  {
+   "ruta": "mods/entity_model_features-3.3.11-1.21.4-fabric.jar",
+   "sha512": "7fcc69eda70cbe0e28d7ff72ce295cc04c539b6b7618eeda56a4d05a1428903048fb0dc4e23d840d9f4fd0cd3e25e3219cbded0f17fbd2d69fe8a722bf5ec69a",
+   "tam": 659261,
+   "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/lcVTU0jz/entity_model_features-3.3.11-1.21.4-fabric.jar",
+   "id": "entity_model_features"
+  },
+  {
+   "ruta": "mods/entity_texture_features-7.2.5-1.21.4-fabric.jar",
+   "sha512": "bc164a0388085609315c6d4ab7c5bebec7c8b763b3dcd6d2f7a3468a7b2b11c9cad35437786d06a18f846fa70a67bfcb2e6ec207d2934ba73284424063891225",
+   "tam": 803852,
+   "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/gP4tlKGK/entity_texture_features-7.2.5-1.21.4-fabric.jar",
+   "id": "entity_texture_features"
+  },
+  {
+   "ruta": "mods/entityculling-fabric-1.12.2-mc1.21.4.jar",
+   "sha512": "dff6dc2d6cc93d8389066d2e6e59e5aa462178af8a8556b8a7fe2dc4c2d9b6400e25d1ab744f0243ef56e31b425ca4bec913cb7e37f0dfab799fd0f74f5542e9",
+   "tam": 1536260,
+   "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/TgLy2wiM/entityculling-fabric-1.12.2-mc1.21.4.jar",
+   "id": "entityculling"
+  },
+  {
+   "ruta": "mods/fabric-api-0.119.4+1.21.4.jar",
+   "sha512": "16b679f6a42549ca3b6bc147de710b2c8ba2d5e4661ed88df22782c05a4a5f6c1163d7b13867687ed91acde0fdfe5a5037d05662431c946865b58396284e7ee7",
+   "tam": 2149128,
+   "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/p96k10UR/fabric-api-0.119.4%2B1.21.4.jar",
+   "id": "fabric-api"
+  },
+  {
+   "ruta": "mods/fancymenu_fabric_3.7.1_MC_1.21.4.jar",
+   "sha512": "3f546c35a257ecc98bcf0be5b16277dc718c580445d2681096fb98bf60fae9f4ece266fe843753ff57f25c5fc18eb60b111a07771c827c93fa3b7b007a9721c8",
+   "tam": 3890365,
+   "url": "https://cdn.modrinth.com/data/Wq5SjeWM/versions/rRtRRSD0/fancymenu_fabric_3.7.1_MC_1.21.4.jar",
+   "id": "fancymenu"
+  },
+  {
+   "ruta": "mods/ferritecore-7.1.3-fabric.jar",
+   "sha512": "74487d6efa6e973914665d0fdf366156c47e26a0e52a492ec5d5b68d7ea331535fa2cb46eb95a8846e3b2f0318bbcfdff3885df0bfce1bc83696b211d95e9863",
+   "tam": 109879,
+   "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/7KqeXPRS/ferritecore-7.1.3-fabric.jar",
+   "id": "ferritecore"
+  },
+  {
+   "ruta": "mods/hhcactualizador-1.0.0.jar",
+   "sha512": "eeca0d9767920aea0da78ff73591feab7a86b7df6bff239edb343001274bedc1338ce2021c568122871d9224a54ec7aca8e77b69b5fa8bc5f6f9df65a8ac231f",
+   "tam": 80563,
+   "url": "mods/hhcactualizador-1.0.0.jar",
+   "id": "hhcactualizador",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/hhccine-1.3.0.jar",
+   "sha512": "9042a2e4e332c2935fb4bd8c971776f9db3b28902948e4225d328692c7729cf7caed8b6123e1e94a577aaf068c0dab5f2130887e5d2a4456d25bfca9f9991372",
+   "tam": 4307250,
+   "url": "mods/hhccine-1.3.0.jar",
+   "id": "hhccine",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/hhchud-0.25.8.jar",
+   "sha512": "f8692b873d8a463240ee03fad8e334dd229fdc4f25ef78cc5ba1599976e2ca17b5f7b49a71425cfa3dae11306d63135226312fcb2837429ffbb98ba6ff45d5c1",
+   "tam": 22130062,
+   "url": "mods/hhchud-0.25.8.jar",
+   "id": "hhchud",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/hhcteclas-1.61.0.jar",
+   "sha512": "e655bbf1cae784724b467342a661a098a59e1de182de888b4e9ca34e6dcd0548e4aeb7bb270920811c59a3799e64f447deff0dcd62c5e4c017ee2fd4b542b83a",
+   "tam": 17816045,
+   "url": "mods/hhcteclas-1.61.0.jar",
+   "id": "hhcteclas",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/iris-fabric-1.8.8+mc1.21.4.jar",
+   "sha512": "5296c4b0c0be6d5259b985577154c02e6534818465205e6995b5229b26414b423d333199152693118a897f31312e4de051abe28df7d0dd0950c8b649e54a50a0",
+   "tam": 2682702,
+   "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar",
+   "id": "iris"
+  },
+  {
+   "ruta": "mods/konkrete_fabric_1.9.9_MC_1.21.4.jar",
+   "sha512": "56e7ef35274af38ee6f83ffd196a7ebe84d2cf747f3638bbbcf79f28c435ce7ebe4869a345c1352a727c20a4cc336e27b595f549fd850b781d2c22dfffc43934",
+   "tam": 787890,
+   "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/9I475ADm/konkrete_fabric_1.9.9_MC_1.21.4.jar",
+   "id": "konkrete"
+  },
+  {
+   "ruta": "mods/lambdynamiclights-4.1.3+1.21.4.jar",
+   "sha512": "9e38e30b68f40b4028179355027b3e3d0e037a4781f6fe883d2ac98d557e4d5a13b8b1efda893061c6ebb7edee3bbfc15a32217cd4f6a7a393e6c4595958c33b",
+   "tam": 1038224,
+   "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/zghzVa4c/lambdynamiclights-4.1.3%2B1.21.4.jar",
+   "id": "lambdynlights"
+  },
+  {
+   "ruta": "mods/melody_fabric_1.0.10_MC_1.21.jar",
+   "sha512": "a7e13e66d3d406b26ee7e5394ae84653d1b9a4f1e4151a2f925fb07869576d6a3b419ba5702bd1ff5bad91054a66f5071720e17f85e1579e8e4f83664bc3dc5e",
+   "tam": 188035,
+   "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
+   "id": "melody"
+  },
+  {
+   "ruta": "mods/modern-true-darkness-HHC-sealed_mc1_21_4.jar",
+   "sha512": "dc13831a9350d48f9b236424c225892f333ce64720aca119eba5fd4af7dd88536cda2c3ff43834c3df087859d02df6f7ec3e098a3be6de37dc3c3e1df2005128",
+   "tam": 123820,
+   "url": "mods/modern-true-darkness-HHC-sealed_mc1_21_4.jar",
+   "id": "modern-true-darkness",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/modernfix-fabric-5.20.3+mc1.21.4.jar",
+   "sha512": "ae49114c92a048c9ce79e197fc4df028e186cf13546e710f72247382fa8076f0b70d6aa3224951f4a36c886ca236f099a011f20b021a2b0d1a75c631da4d7d52",
+   "tam": 436498,
+   "url": "https://cdn.modrinth.com/data/nmDcB62a/versions/ZGxQddYr/modernfix-fabric-5.20.3%2Bmc1.21.4.jar",
+   "id": "modernfix"
+  },
+  {
+   "ruta": "mods/modmenu-13.0.4.jar",
+   "sha512": "863f7c367898e0fce283b11554d253f05acadf46057ab0d2c14a592582ce35bbd9cf4f4b8cf1e3658a6f7a4bb765f9e49a8a02127edbe017daeea8fb24b0ab4f",
+   "tam": 1050885,
+   "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/qEKKsTqd/modmenu-13.0.4.jar",
+   "id": "modmenu"
+  },
+  {
+   "ruta": "mods/nia-1.0.0-1.21.4.jar",
+   "sha512": "5ef4ec5fe29002630b38b2a4a159dd78b012d813e356d65f9d4289c1c06d9834e11a256566815e24b590d129f70a34936de5ce87a6f0ba8c470291aff09c853e",
+   "tam": 57959,
+   "url": "mods/nia-1.0.0-1.21.4.jar",
+   "id": "nia"
+  },
+  {
+   "ruta": "mods/nuit-fabric-1.0.0-beta.1+mc1.21.4.jar",
+   "sha512": "6731767b6d48cb60d8a3c4f72b87d698a9dfb9af02f63164b0abc3c38f4d3e612a206fffa1adbbacaae8e0d8278a7d18c2fa27469d0a8e7f70ce817988be4d47",
+   "tam": 143855,
+   "url": "https://cdn.modrinth.com/data/YBz7DOs8/versions/5UXtojrL/nuit-fabric-1.0.0-beta.1%2Bmc1.21.4.jar",
+   "id": "nuit"
+  },
+  {
+   "ruta": "mods/nvidium-0.4.1-beta9-1.21.4.jar",
+   "sha512": "6711e624c909cf68785f114f2b67f5ad7cd6516d5598f5771b37e67a59cd86a03555d20843c3a0805e17274d2f28b3c40883878aaa6312dbadd47b4d8a92b0e6",
+   "tam": 170323,
+   "url": "mods/nvidium-0.4.1-beta9-1.21.4.jar",
+   "id": "nvidium"
+  },
+  {
+   "ruta": "mods/reactivemusic-1.0.3+1.21.4.jar",
+   "sha512": "d4213ccfc846b1ac413e63f145c16b1d6b23bc0a014fb653f123e20a9e4889c024810729adf449c60a777c9f7d517a804434b7c90491644711077247dd9118cb",
+   "tam": 294701688,
+   "url": "https://cdn.modrinth.com/data/Bqnfeesx/versions/iJxLUW6F/reactivemusic-1.0.3%2B1.21.4.jar",
+   "id": "reactivemusic"
+  },
+  {
+   "ruta": "mods/skyboxify-3.2+1.21.4-fabric.jar",
+   "sha512": "a057be825ddec63e0751df4f159bdbd9323a411347791d3627dfa35130d86cfec6ec642f1fbb1c702f43478ba90c20c8608a2af90dfbca2e3c95e75c9c441824",
+   "tam": 301843,
+   "url": "https://cdn.modrinth.com/data/DWuwk8aA/versions/LelG4BLL/skyboxify-3.2%2B1.21.4-fabric.jar",
+   "id": "skyboxify"
+  },
+  {
+   "ruta": "mods/sodium-fabric-0.6.13+mc1.21.4.jar",
+   "sha512": "2c72ca2ddfd27e29ff6c24fccdf6f3d80857bd1014c707017f96cb4a424f94918e53ba21d85f22e3c9171803f8d2c12c99ae857d38d8e85546cc65960b95a2f1",
+   "tam": 1306799,
+   "url": "https://cdn.modrinth.com/data/AANobbMI/versions/c3YkZvne/sodium-fabric-0.6.13%2Bmc1.21.4.jar",
+   "id": "sodium"
+  },
+  {
+   "ruta": "mods/sound-physics-remastered-fabric-1.21.4-1.4.10.jar",
+   "sha512": "992beea48814c301a3553867034670951bb7d469b6e323a3d9ccacd3cc811c4f76fba6c49975e16ae4fc44f318204f4c6bf7ec2a88b62159d92a6f1f81d2beaa",
+   "tam": 203165,
+   "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/NspcVzoa/sound-physics-remastered-fabric-1.21.4-1.4.10.jar",
+   "id": "sound_physics_remastered"
+  },
+  {
+   "ruta": "mods/voicechat-fabric-1.21.4-2.6.21.jar",
+   "sha512": "95e4c986590a111acd2d4c0cba4d54d477efb0425af20bcc3d273d10d5aa6af187f9e251eddcdc84623517793542bffe7daa15168ee541251b66a50ea00fb415",
+   "tam": 5372141,
+   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/sy5XBA6v/voicechat-fabric-1.21.4-2.6.21.jar",
+   "id": "voicechat"
+  },
+  {
+   "ruta": "mods/yet_another_config_lib_v3-3.8.2+1.21.4-fabric.jar",
+   "sha512": "4c44736033fe6a662155fb46c0e65e1e4d5011d397c671a2ba86ddb8d0cc3e196cd17d01c4270cec465e0d90664b56054f0d6f9cf743a4fa909c984355194df5",
+   "tam": 1130824,
+   "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/kcTd0BNZ/yet_another_config_lib_v3-3.8.2%2B1.21.4-fabric.jar",
+   "id": "yet_another_config_lib_v3"
+  },
+  {
+   "ruta": "servers.dat",
+   "sha512": "713fea80de8666e611c8ed8a2e35eb03ec90c585325d6abc67b48a281ac2b7427a1c7c2e6acc5c67b732824f56208bc80bb12f37c0aca3d91bcba1134bca7c4c",
+   "tam": 2724,
+   "url": "servers.dat",
+   "una_vez": true
+  }
+ ]
+}
