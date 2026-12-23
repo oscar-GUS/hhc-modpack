@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 11,
+ "version": 12,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -605,10 +605,10 @@
    "fijo": true
   },
   {
-   "ruta": "mods/hhchud-0.25.8.jar",
-   "sha512": "f8692b873d8a463240ee03fad8e334dd229fdc4f25ef78cc5ba1599976e2ca17b5f7b49a71425cfa3dae11306d63135226312fcb2837429ffbb98ba6ff45d5c1",
-   "tam": 22130062,
-   "url": "mods/hhchud-0.25.8.jar",
+   "ruta": "mods/hhchud-0.26.0.jar",
+   "sha512": "afc8a6a69d8b6a30750b06a82e2673eaea0506cde3645b1b60f5d1a9bfb7db1de84162bd3038fa02d237c8230e71dceef3e97e5811cdcddaf7d9516bab906b1f",
+   "tam": 23128979,
+   "url": "mods/hhchud-0.26.0.jar",
    "id": "hhchud",
    "fijo": true
   },
