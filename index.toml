@@ -412,8 +412,8 @@ file = "mods/hhchud-0.25.8.jar"
 hash = "c3f3bd327734fba10a32de0d996609ba3513621b40a62a1028cef19a7fe75ca7"
 
 [[files]]
-file = "mods/hhcteclas-1.61.0.jar"
-hash = "8aa6807634895cce5e44d9ff21c8674a32a25197dabeb27fb48adc3afae68278"
+file = "mods/hhcteclas-1.61.1.jar"
+hash = "e5226eea8448c979ae75795d64c836aa8a3dfd9a1568371cd83c89ad59618d22"
 
 [[files]]
 file = "mods/immediatelyfast-fabric-1-8-7-1-21-4.pw.toml"
