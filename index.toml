@@ -471,10 +471,6 @@ hash = "c36756cb528aa21c8b087fff073a0150ea70df488b6f962012122fef16a1a636"
 metafile = true
 
 [[files]]
-file = "mods/nvidium-0.4.1-beta9-1.21.4.jar"
-hash = "b5b6fd60175683971b5dafb55e0f03003ae628c1de924370758fb360accda20e"
-
-[[files]]
 file = "mods/reactivemusic-1-0-3-1-21-4.pw.toml"
 hash = "1f9cfea7621ca6f99a307db34bc2e88ba85ead7085734dbbaea4b3ed0c93df2e"
 metafile = true

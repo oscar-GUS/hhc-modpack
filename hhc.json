@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 17,
+ "version": 18,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -698,13 +698,6 @@
    "tam": 143855,
    "url": "https://cdn.modrinth.com/data/YBz7DOs8/versions/5UXtojrL/nuit-fabric-1.0.0-beta.1%2Bmc1.21.4.jar",
    "id": "nuit"
-  },
-  {
-   "ruta": "mods/nvidium-0.4.1-beta9-1.21.4.jar",
-   "sha512": "6711e624c909cf68785f114f2b67f5ad7cd6516d5598f5771b37e67a59cd86a03555d20843c3a0805e17274d2f28b3c40883878aaa6312dbadd47b4d8a92b0e6",
-   "tam": 170323,
-   "url": "mods/nvidium-0.4.1-beta9-1.21.4.jar",
-   "id": "nvidium"
   },
   {
    "ruta": "mods/reactivemusic-1.0.3+1.21.4.jar",
