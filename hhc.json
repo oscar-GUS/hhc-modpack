@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 25,
+ "version": 26,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -596,10 +596,10 @@
    "fijo": true
   },
   {
-   "ruta": "mods/hhcchunks-1.4.0.jar",
-   "sha512": "425a701c335f39b6577e6153d231cebd0069ade7bcd4f00f68391aaad5911c181c00aeb393b818f9a8bb1ddac5479f9435b50bb4e432bc790332b1c8febe9ae6",
-   "tam": 41374,
-   "url": "mods/hhcchunks-1.4.0.jar",
+   "ruta": "mods/hhcchunks-1.5.2.jar",
+   "sha512": "6a02ebf71c871a6ae84afb6562b465606cda67a99bf0f704a2fc9201f75ef1d9889c20adb53c97faf5a4c26e2a271036c1c1059235997d868de479c7fff5ac01",
+   "tam": 53005,
+   "url": "mods/hhcchunks-1.5.2.jar",
    "id": "hhcchunks",
    "fijo": true
   },
