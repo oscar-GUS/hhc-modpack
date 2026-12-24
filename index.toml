@@ -411,6 +411,10 @@ file = "mods/hhchud-0.26.0.jar"
 hash = "d2b3497b3f344a1af484b9cff70ecffce542d4d1a2d0581f57d20c5b92834299"
 
 [[files]]
+file = "mods/hhcmusica-1.0.0.jar"
+hash = "8c4ce94296d6f7b1fb22802bd46d53b26fb76e06b1951361d467d70aa2a04bbb"
+
+[[files]]
 file = "mods/hhcteclas-1.61.1.jar"
 hash = "e5226eea8448c979ae75795d64c836aa8a3dfd9a1568371cd83c89ad59618d22"
 

@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 13,
+ "version": 14,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -609,6 +609,14 @@
    "tam": 23128979,
    "url": "mods/hhchud-0.26.0.jar",
    "id": "hhchud",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/hhcmusica-1.0.0.jar",
+   "sha512": "a82d93b3c27b1e55825da826d473804d920b849a578efa78b273d17e6b95b81785fab5c10db7190732ca8bea358343c6dc45d2decbe79e3ca70a02ff96b6f445",
+   "tam": 2413,
+   "url": "mods/hhcmusica-1.0.0.jar",
+   "id": "hhcmusica",
    "fijo": true
   },
   {
