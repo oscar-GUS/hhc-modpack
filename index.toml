@@ -12,7 +12,7 @@ preserve = true
 
 [[files]]
 file = "config/bobby.conf"
-hash = "473f6d47f14fcc03a36882ce5d4a833d38f06a10f23de01affeaef18575065a6"
+hash = "e95398067bb51b80e82960de09a2688acca007a9652d5c05a50cf5f754e98211"
 
 [[files]]
 file = "config/c2me.toml"
