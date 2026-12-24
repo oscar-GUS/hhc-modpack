@@ -403,8 +403,8 @@ file = "mods/hhcactualizador-1.0.0.jar"
 hash = "657f6f7875b7f54794b84eff272d3486695fad17f6b5e86538447cf1c0dd1ea6"
 
 [[files]]
-file = "mods/hhcchunks-1.5.2.jar"
-hash = "0a593689a1ead2da800987a0add35be0000e97d07684b0c35b030f74918e9c25"
+file = "mods/hhcchunks-1.5.3.jar"
+hash = "bdcfeec3ecad273731de673ee6c5d8077fb4de71df60e5a1e0e931d7e1828d0f"
 
 [[files]]
 file = "mods/hhccine-1.3.1.jar"
