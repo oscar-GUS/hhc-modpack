@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 12,
+ "version": 13,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -20,10 +20,9 @@
   },
   {
    "ruta": "config/bobby.conf",
-   "sha512": "ed0c7c0f57aed67676877eba16c73ed0b8ca4c8621da9f73b799f4decb863abbf3d138d3a5d11e230b1c6e35e1775f2c6a845b4bc53e32824b078958f7774b52",
-   "tam": 1984,
-   "url": "config/bobby.conf",
-   "una_vez": true
+   "sha512": "d1c8577fb17f1d7bed67d58cb3429a8ca6b386f39d67d5ceb1c12eca0c34b052ee0b95cc715073a9a018a9140a49a20a3c5823dbe832aface2c50406bccea553",
+   "tam": 1983,
+   "url": "config/bobby.conf"
   },
   {
    "ruta": "config/c2me.toml",
