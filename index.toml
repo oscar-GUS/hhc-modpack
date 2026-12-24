@@ -419,8 +419,8 @@ file = "mods/hhcmusica-1.0.0.jar"
 hash = "8c4ce94296d6f7b1fb22802bd46d53b26fb76e06b1951361d467d70aa2a04bbb"
 
 [[files]]
-file = "mods/hhcteclas-1.66.0.jar"
-hash = "9ba8f59732433853565843f6e32323569bd61823fd4c206fc9c7d380eb1e1c85"
+file = "mods/hhcteclas-1.67.0.jar"
+hash = "90a387953094a22786fd8ab1cedbcbae86e234f7c5fa71207a72e58caafb4f58"
 
 [[files]]
 file = "mods/immediatelyfast-fabric-1-8-7-1-21-4.pw.toml"
