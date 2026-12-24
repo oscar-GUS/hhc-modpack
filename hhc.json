@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 15,
+ "version": 16,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -593,6 +593,14 @@
    "tam": 80563,
    "url": "mods/hhcactualizador-1.0.0.jar",
    "id": "hhcactualizador",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/hhcchunks-1.0.0.jar",
+   "sha512": "0e7463497860e401f3098ef94e4cc09ac88476b967530de5ccb8384b9cf8e1a4275de5588256a639373bc34e7c9c1f5dff20ee2336c6db90d3fa438bc86493c2",
+   "tam": 3944,
+   "url": "mods/hhcchunks-1.0.0.jar",
+   "id": "hhcchunks",
    "fijo": true
   },
   {
