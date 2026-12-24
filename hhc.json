@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 29,
+ "version": 30,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -628,10 +628,10 @@
    "fijo": true
   },
   {
-   "ruta": "mods/hhcteclas-1.63.0.jar",
-   "sha512": "85d0b0485eacf2c12508bcea60e050c96192b4cfd7e9b703df6219a65e977a60abf3b9753327949ba4be29fa61a83a1ddaacb1bc8041cac15ad30b113320d7a9",
-   "tam": 26802873,
-   "url": "mods/hhcteclas-1.63.0.jar",
+   "ruta": "mods/hhcteclas-1.64.0.jar",
+   "sha512": "876056461e2a7480778cecc07a583aabb8231dbb18249830c0417f609a0064860926ed9191f5493a79642c723f6834987044a6afd141c543f7393e6c35645c77",
+   "tam": 26817308,
+   "url": "mods/hhcteclas-1.64.0.jar",
    "id": "hhcteclas",
    "fijo": true
   },
