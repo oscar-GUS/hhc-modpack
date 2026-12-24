@@ -407,8 +407,8 @@ file = "mods/hhcchunks-1.4.0.jar"
 hash = "b4e17b575030e34236ee86704cb05be4d8ab6eedc9d7e68d929f5b1494213b8a"
 
 [[files]]
-file = "mods/hhccine-1.3.0.jar"
-hash = "2f4fcc795eb3a03bd1ffb7b3f1d9ab49df97460ed0bac886967fc95ca9a931e7"
+file = "mods/hhccine-1.3.1.jar"
+hash = "ab46281e337d105a40f108a75504d0992d46e63ddaf2c7e81f14c138ade0847a"
 
 [[files]]
 file = "mods/hhchud-0.27.0.jar"
