@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 59,
+ "version": 60,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -620,10 +620,10 @@
    "fijo": true
   },
   {
-   "ruta": "mods/hhcminijuegos-1.0.0.jar",
-   "sha512": "f14b01039fb711dccbf55618643df786be8b53ba4ff3c88b75b34c531ddb67b99dd502d14107746b3bda005c740e1195c3fea30ae22efa575ab23ca16d362b94",
-   "tam": 77559333,
-   "url": "mods/hhcminijuegos-1.0.0.jar",
+   "ruta": "mods/hhcminijuegos-1.1.0.jar",
+   "sha512": "004e5296c4539a720cb3eec923267072a1b76024bd4c24e917387f458248bb445be6cbbde3d23963683fa3579ad00504e9b7ff4956876aa6e43b5c476afeb46d",
+   "tam": 79104040,
+   "url": "mods/hhcminijuegos-1.1.0.jar",
    "id": "hhcminijuegos",
    "fijo": true
   },
