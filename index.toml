@@ -419,6 +419,10 @@ file = "mods/hhchud-0.28.10.jar"
 hash = "51514e616665b906d3edea24540a50c7746d9c3ca10cd5ee74b2c39684a8f96a"
 
 [[files]]
+file = "mods/hhcmedidor-1.0.0.jar"
+hash = "b5644ce00c00965bb636fc099d66f2a2f2153fece04a35519a345a08c50656da"
+
+[[files]]
 file = "mods/hhcminijuegos-1.1.0.jar"
 hash = "3500565988b7d86cbf0df21164d7bebce298967f8d744cf35c120689b0fc78d3"
 

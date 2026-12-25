@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 76,
+ "version": 77,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -625,6 +625,14 @@
    "tam": 26721765,
    "url": "mods/hhchud-0.28.10.jar",
    "id": "hhchud",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/hhcmedidor-1.0.0.jar",
+   "sha512": "77aeee3966cd3c823626d86a34e3ee2af2548ce8e8f3db9de03d70539ef83abba2c61cf66de5bfaffff16650d29b47358950cf78bb489a4413264c63e6ca0bcf",
+   "tam": 8247,
+   "url": "mods/hhcmedidor-1.0.0.jar",
+   "id": "hhcmedidor",
    "fijo": true
   },
   {
