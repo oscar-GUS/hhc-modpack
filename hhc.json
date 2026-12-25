@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 62,
+ "version": 63,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -588,10 +588,10 @@
    "id": "ferritecore"
   },
   {
-   "ruta": "mods/hhcactualizador-1.0.0.jar",
-   "sha512": "eeca0d9767920aea0da78ff73591feab7a86b7df6bff239edb343001274bedc1338ce2021c568122871d9224a54ec7aca8e77b69b5fa8bc5f6f9df65a8ac231f",
-   "tam": 80563,
-   "url": "mods/hhcactualizador-1.0.0.jar",
+   "ruta": "mods/hhcactualizador-1.0.2.jar",
+   "sha512": "eb5dde989f813d681f57b1b281830368208494d67bd680e3ed3dac8b6a2b6df5ff80c82af238ecf32c00f25fea656ec8b17975d6f3925e85e6b0479d5db65597",
+   "tam": 88715,
+   "url": "mods/hhcactualizador-1.0.2.jar",
    "id": "hhcactualizador",
    "fijo": true
   },

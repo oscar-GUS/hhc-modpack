@@ -399,8 +399,8 @@ hash = "b846b910277f0f4a74c2668e1bb723239ea6b857e99241940c31c42eeb212d2c"
 metafile = true
 
 [[files]]
-file = "mods/hhcactualizador-1.0.0.jar"
-hash = "657f6f7875b7f54794b84eff272d3486695fad17f6b5e86538447cf1c0dd1ea6"
+file = "mods/hhcactualizador-1.0.2.jar"
+hash = "4002d2a184c80afe8323dc6157097f791194fc05a8c220a7180c07c0ebb9ed94"
 
 [[files]]
 file = "mods/hhcchunks-1.6.0.jar"
