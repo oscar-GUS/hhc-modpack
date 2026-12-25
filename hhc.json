@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 71,
+ "version": 72,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -609,6 +609,14 @@
    "tam": 4307261,
    "url": "mods/hhccine-1.3.1.jar",
    "id": "hhccine",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/hhceventos-1.0.0.jar",
+   "sha512": "8702a6bcdb1c5e90500f0b1f2af6e6200b4df0b35ce62afccec6a15a8327bc3833d2dfb1ba782854135e2ae1a4d1c74415164d0162572e61c036c5128dbfb92d",
+   "tam": 122863,
+   "url": "mods/hhceventos-1.0.0.jar",
+   "id": "hhceventos",
    "fijo": true
   },
   {
