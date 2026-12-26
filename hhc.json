@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 95,
+ "version": 96,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -596,10 +596,10 @@
    "fijo": true
   },
   {
-   "ruta": "mods/hhcchunks-1.6.1.jar",
-   "sha512": "1657b8e6a5e90c5102688ac77e98415f2991d11a3080d86adb81ddb86caffb0abbb780068f05104915fd06060a3d3d66f4aa9c824d07a710fe6acfa46eb4e6ae",
-   "tam": 96726,
-   "url": "mods/hhcchunks-1.6.1.jar",
+   "ruta": "mods/hhcchunks-1.6.2.jar",
+   "sha512": "81b56c38e9dc7487c43031eaa58f342a47b14ae088dd0fb48a35ce97b474bf3e60337d6180973403f3fa21b49a4427b642f6eb928b65b47732aa7d60211089aa",
+   "tam": 96944,
+   "url": "mods/hhcchunks-1.6.2.jar",
    "id": "hhcchunks",
    "fijo": true
   },
@@ -649,6 +649,14 @@
    "tam": 2413,
    "url": "mods/hhcmusica-1.0.0.jar",
    "id": "hhcmusica",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/hhcpaisaje-1.0.0.jar",
+   "sha512": "19fd56026e601a2bb0cc419fe3e2edd1e2e9c6c76923604cdbb4573d9e3a50155718a8f0bf77fdfa38c74d34708e9e6159ab8336d09177f5928e4ea0509787cf",
+   "tam": 17128962,
+   "url": "mods/hhcpaisaje-1.0.0.jar",
+   "id": "hhcpaisaje",
    "fijo": true
   },
   {

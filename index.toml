@@ -403,8 +403,8 @@ file = "mods/hhcactualizador-1.0.2.jar"
 hash = "4002d2a184c80afe8323dc6157097f791194fc05a8c220a7180c07c0ebb9ed94"
 
 [[files]]
-file = "mods/hhcchunks-1.6.1.jar"
-hash = "df1f388ba33575548d43352cd097b7f2505fa75019b5e8772d11e3e96251c56d"
+file = "mods/hhcchunks-1.6.2.jar"
+hash = "d7604040b3b9731a7ac4400920f0de05e96a5d3145ed7ba369881209b839e44d"
 
 [[files]]
 file = "mods/hhccine-1.4.0.jar"
@@ -429,6 +429,10 @@ hash = "0a20508d0a9bfbc1e7139034486cad7a0ea3e311bac9bf2909be317d5e026dc8"
 [[files]]
 file = "mods/hhcmusica-1.0.0.jar"
 hash = "8c4ce94296d6f7b1fb22802bd46d53b26fb76e06b1951361d467d70aa2a04bbb"
+
+[[files]]
+file = "mods/hhcpaisaje-1.0.0.jar"
+hash = "52f10ec7fd12757ad84c0580355ee5410662e1f6c67ee212c4e0e5136f33d81c"
 
 [[files]]
 file = "mods/hhcteclas-1.69.35.jar"
