@@ -407,8 +407,8 @@ file = "mods/hhcchunks-1.6.2.jar"
 hash = "d7604040b3b9731a7ac4400920f0de05e96a5d3145ed7ba369881209b839e44d"
 
 [[files]]
-file = "mods/hhccine-1.4.0.jar"
-hash = "8bfac3fedf6e624567bbf24183f5e8d4226a539cf6ad000f2bf6648fe5293791"
+file = "mods/hhccine-1.5.0.jar"
+hash = "d261617ed82e8f7fb809d58422357afcb30434cd2018449413406c5c1642de3d"
 
 [[files]]
 file = "mods/hhceventos-1.0.0.jar"
