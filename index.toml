@@ -431,8 +431,8 @@ file = "mods/hhcmusica-1.0.0.jar"
 hash = "8c4ce94296d6f7b1fb22802bd46d53b26fb76e06b1951361d467d70aa2a04bbb"
 
 [[files]]
-file = "mods/hhcpaisaje-2.0.0.jar"
-hash = "555e344d74c59df81b34b3a369aabd85bd8abb49c82ef0f93300d43366292183"
+file = "mods/hhcpaisaje-2.1.0.jar"
+hash = "23c6340d4fe04064ba02613487ac387b8ea2ae4d31ce67fd6e6ff786d2df075b"
 
 [[files]]
 file = "mods/hhcteclas-1.69.37.jar"

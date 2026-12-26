@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 107,
+ "version": 108,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -652,10 +652,10 @@
    "fijo": true
   },
   {
-   "ruta": "mods/hhcpaisaje-2.0.0.jar",
-   "sha512": "3c8a6ee8b92812fb803569a5514e325007eac25fd077f61afb05f08486bb46eadf65da44da696178b31e9e75ac9429309e3eb2d23e07f788ccb305e4dbb57132",
-   "tam": 36193441,
-   "url": "mods/hhcpaisaje-2.0.0.jar",
+   "ruta": "mods/hhcpaisaje-2.1.0.jar",
+   "sha512": "43a16948613a3849549d9856865e5356cf50607f436e0f3da29a4637550fb92cec78a91ca8798464c9fb6b8fba1dd06a73f49397dcd40837bbec8048f46377cd",
+   "tam": 25915924,
+   "url": "mods/hhcpaisaje-2.1.0.jar",
    "id": "hhcpaisaje",
    "fijo": true
   },
