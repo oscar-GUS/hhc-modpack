@@ -1,12 +1,12 @@
 name = "HHC"
 author = "HHC"
-version = "102"
+version = "103"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "83eec031bdea3ae98ab0ebe2181c645a36628f6412c8f14672ed0bd458a501b7"
+hash = "0e2e90f980a3ed262b8d9eda466c96bbf38d3ccd45eca5a9ac5f490d585b97ea"
 
 [versions]
 minecraft = "1.21.4"
