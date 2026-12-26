@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 98,
+ "version": 99,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -604,10 +604,10 @@
    "fijo": true
   },
   {
-   "ruta": "mods/hhccine-1.5.0.jar",
-   "sha512": "0cb17856f77234dbe0969ac1e6929eeee31e7ab460b7a3f2dae1f340b9402eaac4aa07375638241bfc02e80fcc2590ee14539feb5f2fab725a557f8cedc93bbc",
-   "tam": 9662062,
-   "url": "mods/hhccine-1.5.0.jar",
+   "ruta": "mods/hhccine-1.5.1.jar",
+   "sha512": "721d29dba51d164301f1a73b4d1e9b6e89e99d20763287319ab6f64a74175fcb676573c3143d47e2fb908f79b75f4b141d389da6f03a8a8cb269965969adba9d",
+   "tam": 9662241,
+   "url": "mods/hhccine-1.5.1.jar",
    "id": "hhccine",
    "fijo": true
   },
