@@ -444,11 +444,6 @@ hash = "c89723de4f14e6483119427327981ad787e83a273846ef61a83cb09836dd9979"
 metafile = true
 
 [[files]]
-file = "mods/iris-fabric-1-8-8-mc1-21-4.pw.toml"
-hash = "3466ff4e86e527d209e1b3a63339639672cc34a2729c0b8aabd6fc8e08d5a743"
-metafile = true
-
-[[files]]
 file = "mods/konkrete-fabric-1-9-9-mc-1-21-4.pw.toml"
 hash = "62158a3c3012ac304bf79ab1a269fbffe8a2d4b578221acf680d4c759ee84bbd"
 metafile = true

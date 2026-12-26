@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 117,
+ "version": 118,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -666,13 +666,6 @@
    "url": "mods/hhcteclas-1.69.38.jar",
    "id": "hhcteclas",
    "fijo": true
-  },
-  {
-   "ruta": "mods/iris-fabric-1.8.8+mc1.21.4.jar",
-   "sha512": "5296c4b0c0be6d5259b985577154c02e6534818465205e6995b5229b26414b423d333199152693118a897f31312e4de051abe28df7d0dd0950c8b649e54a50a0",
-   "tam": 2682702,
-   "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/Ca054sTe/iris-fabric-1.8.8%2Bmc1.21.4.jar",
-   "id": "iris"
   },
   {
    "ruta": "mods/konkrete_fabric_1.9.9_MC_1.21.4.jar",
