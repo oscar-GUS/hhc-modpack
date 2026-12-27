@@ -411,8 +411,8 @@ file = "mods/hhccine-1.7.0.jar"
 hash = "a0a6c29139db00b2bb55bdc7d824471d221e16a74ab2950ce41fd59d298688eb"
 
 [[files]]
-file = "mods/hhceventos-1.1.0.jar"
-hash = "4ffe1a1cb6b17daae3717e9656920faeff6ce4da02c298a7034a3e0c886d433d"
+file = "mods/hhceventos-1.2.0.jar"
+hash = "497340a9e292c43628b50cb5d1ac3d023a8710495f555e4c96c8acf761cc7e3a"
 
 [[files]]
 file = "mods/hhchud-0.28.32.jar"
