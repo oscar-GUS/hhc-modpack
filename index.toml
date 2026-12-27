@@ -415,8 +415,8 @@ file = "mods/hhceventos-1.3.0.jar"
 hash = "c509a09e6767311f553939a72f99662b86cbd85325b47bf890d6595487acc311"
 
 [[files]]
-file = "mods/hhchud-0.28.34.jar"
-hash = "0d7bdf92197c8c43ccd5bd8e731990d34a77b6464084e34ec6dfec9426b27f0e"
+file = "mods/hhchud-0.28.35.jar"
+hash = "b12a71024a289a0e654eb484381dc6a40b3b237e36c6af00fdb557a8710cfc3c"
 
 [[files]]
 file = "mods/hhcmedidor-1.0.0.jar"
