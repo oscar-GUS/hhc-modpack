@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 156,
+ "version": 157,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -637,10 +637,10 @@
    "fijo": true
   },
   {
-   "ruta": "mods/hhcmusica-2.1.0.jar",
-   "sha512": "ae353808bca4b15a2703a23558f479050689493aa6d4db7ef4c904fc5977577ae235f6281000b44d812a5b555e1c649048421226adfb845e48847bec7883bfaa",
-   "tam": 44695,
-   "url": "mods/hhcmusica-2.1.0.jar",
+   "ruta": "mods/hhcmusica-2.2.0.jar",
+   "sha512": "09ca577de950998daf10c0ee5b849cbab2075afde265716467653bf7e337153652ad561e3889ff0e0390bd0150a87bc9db381bec4118161e10ebceb0531200fd",
+   "tam": 45394,
+   "url": "mods/hhcmusica-2.2.0.jar",
    "id": "hhcmusica",
    "fijo": true
   },
@@ -653,6 +653,14 @@
    "fijo": true
   },
   {
+   "ruta": "mods/hhcost-costas-1.0.0.jar",
+   "sha512": "5b82e6e739bca8531bbf0a77a3ec17fd210b8079153bbd7eeefe7485de2f4d8cf644973b50ff6f582d3edd48dbbd2933e550f5730d43ea8f77f15850be0a7c3d",
+   "tam": 28348108,
+   "url": "mods/hhcost-costas-1.0.0.jar",
+   "id": "hhcost-costas",
+   "fijo": true
+  },
+  {
    "ruta": "mods/hhcost-cripta-1.0.0.jar",
    "sha512": "aa9ba3109ffc67f33eb1244630d165fb2d0a9ad4cfd24893d61112042824fd046cda534d43fa940b13b0b72b6770a1757b9c9d546d0d642b7193d0b4bb523e9c",
    "tam": 9452183,
@@ -661,11 +669,35 @@
    "fijo": true
   },
   {
+   "ruta": "mods/hhcost-dungeons-1.0.0.jar",
+   "sha512": "5f37f6337d98e39dfdf7573951d9110bbb3ed49c37e1fa25de8aa9845152d4ed6dea014a6068e6d9db2fef602ce92bbbed1fa72e4d4c83c6905b28b7cf0b0998",
+   "tam": 11466954,
+   "url": "mods/hhcost-dungeons-1.0.0.jar",
+   "id": "hhcost-dungeons",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/hhcost-otros-1.0.0.jar",
+   "sha512": "75a70e604a95190623206a5d86205a8a52c5e00df3790773a02a48c359b59ac18674be61b17fff0f4ace8133471311897e924832e76e35b8de595fc261444dd0",
+   "tam": 43087440,
+   "url": "mods/hhcost-otros-1.0.0.jar",
+   "id": "hhcost-otros",
+   "fijo": true
+  },
+  {
    "ruta": "mods/hhcost-picos-1.0.0.jar",
    "sha512": "32ede3442aca853f13cad034d0f155207b75b1d6cc5a30ed400e501ee599f627e4cfc690c464a33613ca555c6053a18c59c95ff448cc038c73e296e684704c58",
    "tam": 42817113,
    "url": "mods/hhcost-picos-1.0.0.jar",
    "id": "hhcost-picos",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/hhcost-tierras-1.0.0.jar",
+   "sha512": "b62215db12e1700931bd8be6c3137d923da5b1d354f5867d63d77aaefc8567fd6c1ddf38828c9d996a2e9421fe3f543261acd6e6cc78de8a953fa86cf0567541",
+   "tam": 38630411,
+   "url": "mods/hhcost-tierras-1.0.0.jar",
+   "id": "hhcost-tierras",
    "fijo": true
   },
   {

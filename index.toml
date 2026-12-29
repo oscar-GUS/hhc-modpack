@@ -422,20 +422,36 @@ file = "mods/hhcminijuegos-1.5.0.jar"
 hash = "c4b283dd61e65a13471ac8679de72241f1468efcd5f0d7dd2b3a74623ac6187e"
 
 [[files]]
-file = "mods/hhcmusica-2.1.0.jar"
-hash = "c60e53fa6e6ffd9f515322d0e10b207554de202a9079838809551f3444a6cb43"
+file = "mods/hhcmusica-2.2.0.jar"
+hash = "a6df40c23650d6bc74bd1cd1bfeb2696c8e3c7410f266a0f5051936d2f9f399d"
 
 [[files]]
 file = "mods/hhcost-asterra-1.0.0.jar"
 hash = "010b24036914e5637a488f8c7678e041ae3acf328a869fc7a12cadce672bb194"
 
 [[files]]
+file = "mods/hhcost-costas-1.0.0.jar"
+hash = "6fd2511c85dfcddfd9dacedd8bf60993bd142eee80bd62087a6f48e43aea1433"
+
+[[files]]
 file = "mods/hhcost-cripta-1.0.0.jar"
 hash = "33ca18df70a8109863bc706fcf4667be070f459430cfe92245bc624a6bb89ded"
 
 [[files]]
+file = "mods/hhcost-dungeons-1.0.0.jar"
+hash = "b78c44a71b9cc98bbea5753c30866d89ec59cf2387539a7702e0179b6f0f944a"
+
+[[files]]
+file = "mods/hhcost-otros-1.0.0.jar"
+hash = "d33233006878191982c25faad2ac9135899f356eda87fa8a46c23ffbbfcbf071"
+
+[[files]]
 file = "mods/hhcost-picos-1.0.0.jar"
 hash = "a78f2f0475cfa61c765a440ca51a88aa2415a0014e06e4865f0e5da3434fed15"
+
+[[files]]
+file = "mods/hhcost-tierras-1.0.0.jar"
+hash = "570c013aa2e7c3eeb8bd71649cdede5794c5cafeecef8fc70593591983f50552"
 
 [[files]]
 file = "mods/hhcost-valterra-1.0.0.jar"
