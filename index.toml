@@ -1,11 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/ReactiveMusic.json5"
-hash = "236a80b5434ea611d9e9e5ffe44aeb911eae701c29d1e846abb803daf7228653"
-preserve = true
-
-[[files]]
 file = "config/ambientsounds-client.json"
 hash = "50ac3dfa00f68ee70f680033ad0db3d266257afe6dc2599fd0f01ebecee0a56f"
 preserve = true
@@ -427,8 +422,24 @@ file = "mods/hhcminijuegos-1.5.0.jar"
 hash = "c4b283dd61e65a13471ac8679de72241f1468efcd5f0d7dd2b3a74623ac6187e"
 
 [[files]]
-file = "mods/hhcmusica-1.0.0.jar"
-hash = "8c4ce94296d6f7b1fb22802bd46d53b26fb76e06b1951361d467d70aa2a04bbb"
+file = "mods/hhcmusica-2.1.0.jar"
+hash = "c60e53fa6e6ffd9f515322d0e10b207554de202a9079838809551f3444a6cb43"
+
+[[files]]
+file = "mods/hhcost-asterra-1.0.0.jar"
+hash = "010b24036914e5637a488f8c7678e041ae3acf328a869fc7a12cadce672bb194"
+
+[[files]]
+file = "mods/hhcost-cripta-1.0.0.jar"
+hash = "33ca18df70a8109863bc706fcf4667be070f459430cfe92245bc624a6bb89ded"
+
+[[files]]
+file = "mods/hhcost-picos-1.0.0.jar"
+hash = "a78f2f0475cfa61c765a440ca51a88aa2415a0014e06e4865f0e5da3434fed15"
+
+[[files]]
+file = "mods/hhcost-valterra-1.0.0.jar"
+hash = "71be034288beaf59281c0032a8bd3244f4505d68c35e714fc7405f904f5b9a4c"
 
 [[files]]
 file = "mods/hhcpaisaje-2.2.0.jar"
@@ -479,11 +490,6 @@ hash = "1d5290b1e500f0b618bfa30ec30a2f5d1e58af2650d737c3908471ae5c232ed8"
 [[files]]
 file = "mods/nuit-fabric-1-0-0-beta-1-mc1-21-4.pw.toml"
 hash = "c36756cb528aa21c8b087fff073a0150ea70df488b6f962012122fef16a1a636"
-metafile = true
-
-[[files]]
-file = "mods/reactivemusic-1-0-3-1-21-4.pw.toml"
-hash = "1f9cfea7621ca6f99a307db34bc2e88ba85ead7085734dbbaea4b3ed0c93df2e"
 metafile = true
 
 [[files]]

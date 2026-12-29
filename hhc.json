@@ -1,16 +1,9 @@
 {
  "formato": 1,
- "version": 154,
+ "version": 155,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
-  {
-   "ruta": "config/ReactiveMusic.json5",
-   "sha512": "08fc3cc88b6bdbb49559bc74139c686cad3af184b0cd8075ed6267e96708bc04f10272fa690e71bd54dfc12b256bb0765a8c00b715a6ed449d085c1953351463",
-   "tam": 343,
-   "url": "config/ReactiveMusic.json5",
-   "una_vez": true
-  },
   {
    "ruta": "config/ambientsounds-client.json",
    "sha512": "a74fa412a0f814ad6104b2c0b16661d6793928e21f768c4e84963eaa78423005a271d4865c4dbe87ae1ed2c567fd7d3f3088c87134bb1417536e523d38bb41c3",
@@ -644,11 +637,43 @@
    "fijo": true
   },
   {
-   "ruta": "mods/hhcmusica-1.0.0.jar",
-   "sha512": "a82d93b3c27b1e55825da826d473804d920b849a578efa78b273d17e6b95b81785fab5c10db7190732ca8bea358343c6dc45d2decbe79e3ca70a02ff96b6f445",
-   "tam": 2413,
-   "url": "mods/hhcmusica-1.0.0.jar",
+   "ruta": "mods/hhcmusica-2.1.0.jar",
+   "sha512": "ae353808bca4b15a2703a23558f479050689493aa6d4db7ef4c904fc5977577ae235f6281000b44d812a5b555e1c649048421226adfb845e48847bec7883bfaa",
+   "tam": 44695,
+   "url": "mods/hhcmusica-2.1.0.jar",
    "id": "hhcmusica",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/hhcost-asterra-1.0.0.jar",
+   "sha512": "4a4cd887a302e3541760b5e2b1ae70845b1d8cb31fa923787e42bc2818b32630c555eca07a25dbb14d697197d561417e2235dd87509eb6974749340ee4ace6fc",
+   "tam": 28722058,
+   "url": "mods/hhcost-asterra-1.0.0.jar",
+   "id": "hhcost-asterra",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/hhcost-cripta-1.0.0.jar",
+   "sha512": "aa9ba3109ffc67f33eb1244630d165fb2d0a9ad4cfd24893d61112042824fd046cda534d43fa940b13b0b72b6770a1757b9c9d546d0d642b7193d0b4bb523e9c",
+   "tam": 9452183,
+   "url": "mods/hhcost-cripta-1.0.0.jar",
+   "id": "hhcost-cripta",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/hhcost-picos-1.0.0.jar",
+   "sha512": "32ede3442aca853f13cad034d0f155207b75b1d6cc5a30ed400e501ee599f627e4cfc690c464a33613ca555c6053a18c59c95ff448cc038c73e296e684704c58",
+   "tam": 42817113,
+   "url": "mods/hhcost-picos-1.0.0.jar",
+   "id": "hhcost-picos",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/hhcost-valterra-1.0.0.jar",
+   "sha512": "976836b1d61b70e4c83e07620e389d073f851aa3c6f4c7ba6e661cdab78a73784bbfa538c4efda653303dd07edace0e5d23710cf4797b1183867a671a01c393f",
+   "tam": 24953155,
+   "url": "mods/hhcost-valterra-1.0.0.jar",
+   "id": "hhcost-valterra",
    "fijo": true
   },
   {
@@ -723,13 +748,6 @@
    "tam": 143855,
    "url": "https://cdn.modrinth.com/data/YBz7DOs8/versions/5UXtojrL/nuit-fabric-1.0.0-beta.1%2Bmc1.21.4.jar",
    "id": "nuit"
-  },
-  {
-   "ruta": "mods/reactivemusic-1.0.3+1.21.4.jar",
-   "sha512": "d4213ccfc846b1ac413e63f145c16b1d6b23bc0a014fb653f123e20a9e4889c024810729adf449c60a777c9f7d517a804434b7c90491644711077247dd9118cb",
-   "tam": 294701688,
-   "url": "https://cdn.modrinth.com/data/Bqnfeesx/versions/iJxLUW6F/reactivemusic-1.0.3%2B1.21.4.jar",
-   "id": "reactivemusic"
   },
   {
    "ruta": "mods/skyboxify-3.2+1.21.4-fabric.jar",
