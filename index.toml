@@ -354,6 +354,10 @@ hash = "94d8bbe29b1bfff69bdcd928c179900c6e5716f79b3fc60f5c118b9650178a6e"
 metafile = true
 
 [[files]]
+file = "mods/continuity-3.0.0+1.21.4.jar"
+hash = "15532119b71eb17796195a57d21289b30ada0c9e92995fbea170ca59e656e5bb"
+
+[[files]]
 file = "mods/creativecore-fabric-v2-12-35-mc1-21-4.pw.toml"
 hash = "7714e945974f0de092cd2ebad38b087208a06d5cfebb83e172717d99891948fb"
 metafile = true
@@ -404,6 +408,10 @@ hash = "23a0c802bec9046e8c08dd5aaab54265130b738d1f0d7a7f67e1288ae54582e5"
 [[files]]
 file = "mods/hhccine-1.8.0.jar"
 hash = "586438874ee96fba5d5cc7ce1b0a12dad727ddd9b01d962e45cde553d026a48c"
+
+[[files]]
+file = "mods/hhccristales-1.0.0.jar"
+hash = "76770d46e86a790b572622fbfd51b0e73094acc5d29cd7521b229f4693669746"
 
 [[files]]
 file = "mods/hhceventos-1.5.0.jar"

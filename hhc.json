@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 159,
+ "version": 160,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -539,6 +539,13 @@
    "id": "cloth-config"
   },
   {
+   "ruta": "mods/continuity-3.0.0+1.21.4.jar",
+   "sha512": "1f8102be0e545b3a19aba8b63942a2e98ccce7b714d40f33471da77633015491b7cc7e86d2d5adc7a361f7586f1e30e7e5e591deca2d7ebacd9e7e97055c8cca",
+   "tam": 1001061,
+   "url": "mods/continuity-3.0.0%2B1.21.4.jar",
+   "id": "continuity"
+  },
+  {
    "ruta": "mods/entity_model_features-3.3.11-1.21.4-fabric.jar",
    "sha512": "7fcc69eda70cbe0e28d7ff72ce295cc04c539b6b7618eeda56a4d05a1428903048fb0dc4e23d840d9f4fd0cd3e25e3219cbded0f17fbd2d69fe8a722bf5ec69a",
    "tam": 659261,
@@ -602,6 +609,14 @@
    "tam": 7822207,
    "url": "mods/hhccine-1.8.0.jar",
    "id": "hhccine",
+   "fijo": true
+  },
+  {
+   "ruta": "mods/hhccristales-1.0.0.jar",
+   "sha512": "fd2b0686c41f3299a0adf0c31071ebd76dbd87a20cfa1f69e8490117850bcb5f04a023a207f1b13a73574d93d5a8dddff28e7aa0a335c3b317ef17ae6f865019",
+   "tam": 256651,
+   "url": "mods/hhccristales-1.0.0.jar",
+   "id": "hhccristales",
    "fijo": true
   },
   {
