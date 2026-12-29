@@ -460,8 +460,8 @@ file = "mods/hhcpaisaje-2.2.0.jar"
 hash = "fbff658a76884e21c85ac2b63191aecd56fb7319f5c94d09ce2a330950eebdde"
 
 [[files]]
-file = "mods/hhcteclas-1.69.49.jar"
-hash = "b9a56356042b89a1c6820f02cf1eb5832e7c51d70ed260d4c42b8d1bf6bd59c2"
+file = "mods/hhcteclas-1.69.50.jar"
+hash = "37b073bb1102d73e3d534bf28e7fa3c1fc8d224205fbfa87bae22025df65c8d2"
 
 [[files]]
 file = "mods/immediatelyfast-fabric-1-8-7-1-21-4.pw.toml"
