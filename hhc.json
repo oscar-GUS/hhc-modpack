@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 162,
+ "version": 163,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -488,20 +488,6 @@
    "tam": 250,
    "url": "config/yacl.json5",
    "una_vez": true
-  },
-  {
-   "ruta": "mods/AmbientSounds_FABRIC_v6.1.3_mc1.21.4.jar",
-   "sha512": "23594e92fa0fc092a380d5a9c46aaf44cdb666881e3f8418fa02cf2d1850c2326d03cdae683c8354572ba274bff253b5e6206a76f39425ec03f641c81e03aebb",
-   "tam": 83888885,
-   "url": "https://cdn.modrinth.com/data/fM515JnW/versions/qqQs6YzG/AmbientSounds_FABRIC_v6.1.3_mc1.21.4.jar",
-   "id": "ambientsounds"
-  },
-  {
-   "ruta": "mods/CreativeCore_FABRIC_v2.12.35_mc1.21.4.jar",
-   "sha512": "24431c494a91c633fc1099192830e22dba203fa3ba2a309155895c38d22776ddd72021b6fba0c435c538b2f0568ae8ba7571e8041855639c7a76689c0d1c537b",
-   "tam": 1201558,
-   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/ixu9AXyq/CreativeCore_FABRIC_v2.12.35_mc1.21.4.jar",
-   "id": "creativecore"
   },
   {
    "ruta": "mods/ForgeConfigAPIPort-v21.4.3-1.21.4-Fabric.jar",

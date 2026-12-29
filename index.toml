@@ -334,11 +334,6 @@ hash = "121b93764159be6fb7dab523b29a844e2bb78400ce8c48f52135a097e9b0006e"
 preserve = true
 
 [[files]]
-file = "mods/ambientsounds-fabric-v6-1-3-mc1-21-4.pw.toml"
-hash = "8293b1ec49a67f30f2cb8544bae6953aa721799944545ea29cd436e22a9237c6"
-metafile = true
-
-[[files]]
 file = "mods/bobby-5-2-6-mc1-21-4.pw.toml"
 hash = "5ce15e2e1c6c464442aa377f8f42877a7235a6d1e642afcb1ed9c2fcc904da1a"
 metafile = true
@@ -356,11 +351,6 @@ metafile = true
 [[files]]
 file = "mods/continuity-3.0.0+1.21.4.jar"
 hash = "15532119b71eb17796195a57d21289b30ada0c9e92995fbea170ca59e656e5bb"
-
-[[files]]
-file = "mods/creativecore-fabric-v2-12-35-mc1-21-4.pw.toml"
-hash = "7714e945974f0de092cd2ebad38b087208a06d5cfebb83e172717d99891948fb"
-metafile = true
 
 [[files]]
 file = "mods/entity-model-features-3-3-11-1-21-4-fabric.pw.toml"
