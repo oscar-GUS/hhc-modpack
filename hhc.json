@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 170,
+ "version": 171,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -638,10 +638,10 @@
    "fijo": true
   },
   {
-   "ruta": "mods/hhcmusica-2.3.1.jar",
-   "sha512": "65b5a939f6408996af679eb27ee519a613be3944b2c65823f0086beab9154fb5680e65e2795fa1dfa0ae02d9fa9a79d712da271c1c805190d213311bdebf3894",
-   "tam": 45960,
-   "url": "mods/hhcmusica-2.3.1.jar",
+   "ruta": "mods/hhcmusica-2.4.0.jar",
+   "sha512": "74acba0e1b16efe4490e165be763ac00e2ab51b357e4ed9fe3106d14b010678f57e304b7be78bd04ed0e075e929ffae26dfd7a8aebfa39e75a720aa772c39197",
+   "tam": 47496,
+   "url": "mods/hhcmusica-2.4.0.jar",
    "id": "hhcmusica",
    "fijo": true
   },
