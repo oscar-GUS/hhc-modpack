@@ -460,6 +460,10 @@ file = "mods/hhcpaisaje-2.2.0.jar"
 hash = "fbff658a76884e21c85ac2b63191aecd56fb7319f5c94d09ce2a330950eebdde"
 
 [[files]]
+file = "mods/hhcrocas-1.0.2.jar"
+hash = "cbd8c7d4790d8d9c05ec7af9f4305bc1d283d9716ab63bcd16addb33716e2414"
+
+[[files]]
 file = "mods/hhcteclas-1.69.50.jar"
 hash = "37b073bb1102d73e3d534bf28e7fa3c1fc8d224205fbfa87bae22025df65c8d2"
 
