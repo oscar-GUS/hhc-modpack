@@ -420,8 +420,8 @@ file = "mods/hhcminijuegos-1.5.0.jar"
 hash = "c4b283dd61e65a13471ac8679de72241f1468efcd5f0d7dd2b3a74623ac6187e"
 
 [[files]]
-file = "mods/hhcmusica-2.4.0.jar"
-hash = "9210f0d6f934c4d5467b542c9f92511ce0ddbc58912a961b2dab27e45302b984"
+file = "mods/hhcmusica-2.5.0.jar"
+hash = "03740001c88b55449c132ad0aa030dad30eaa07a5a8c199d768b9dda2489058c"
 
 [[files]]
 file = "mods/hhcost-asterra-1.0.0.jar"
