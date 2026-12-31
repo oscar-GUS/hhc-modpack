@@ -464,8 +464,8 @@ file = "mods/hhcrocas-1.0.2.jar"
 hash = "cbd8c7d4790d8d9c05ec7af9f4305bc1d283d9716ab63bcd16addb33716e2414"
 
 [[files]]
-file = "mods/hhcteclas-1.70.6.jar"
-hash = "5c6241a1b8058dd1ef0364c9f9a637b95e3ac76e41f10368d93543f4fe2a8a46"
+file = "mods/hhcteclas-1.70.7.jar"
+hash = "34a57de0e596cce89966bb57985a85a5857affe8674267955c42228cc6ac271c"
 
 [[files]]
 file = "mods/immediatelyfast-fabric-1-8-7-1-21-4.pw.toml"
