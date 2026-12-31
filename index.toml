@@ -404,8 +404,8 @@ file = "mods/hhccristales-1.0.0.jar"
 hash = "76770d46e86a790b572622fbfd51b0e73094acc5d29cd7521b229f4693669746"
 
 [[files]]
-file = "mods/hhceventos-1.5.0.jar"
-hash = "171407f57ef3eb6b892a4483e701fd2e9d244c343141d512dbdd0db8b93366a1"
+file = "mods/hhceventos-1.5.1.jar"
+hash = "e3900eb82d3420f884dfa4a64026fb8b505b15bf4ab6d1c9b6e1c28c78e33c3d"
 
 [[files]]
 file = "mods/hhchud-0.28.57.jar"

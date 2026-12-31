@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 190,
+ "version": 191,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -606,10 +606,10 @@
    "fijo": true
   },
   {
-   "ruta": "mods/hhceventos-1.5.0.jar",
-   "sha512": "bc4f04efe1359e24c8cfbf6b5f4892b4a7e74a3607a3ed31b191c6f30a2d837dc0b583f5b0bd0f921b2f56195b6bb2fbfbc4517fae2c8aae6af36671aedf7fec",
-   "tam": 640300,
-   "url": "mods/hhceventos-1.5.0.jar",
+   "ruta": "mods/hhceventos-1.5.1.jar",
+   "sha512": "0670de048d5d762d5fdfa6fae1169a64a4027377b5d867235934dd481995bd619ae30315007b095629acd99769bea9974d558ca0c5d362fd9f1d31323a01d81c",
+   "tam": 642893,
+   "url": "mods/hhceventos-1.5.1.jar",
    "id": "hhceventos",
    "fijo": true
   },
