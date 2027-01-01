@@ -456,6 +456,10 @@ file = "mods/hhcost-valterra-1.0.0.jar"
 hash = "71be034288beaf59281c0032a8bd3244f4505d68c35e714fc7405f904f5b9a4c"
 
 [[files]]
+file = "mods/hhcpack-0.1.0.jar"
+hash = "d8e22f8c698a39fc20fc49cac851681d320025ed70bbe0e3ebd29beee340a116"
+
+[[files]]
 file = "mods/hhcpaisaje-2.2.0.jar"
 hash = "fbff658a76884e21c85ac2b63191aecd56fb7319f5c94d09ce2a330950eebdde"
 
