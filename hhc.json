@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 208,
+ "version": 209,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -710,10 +710,10 @@
    "fijo": true
   },
   {
-   "ruta": "mods/hhcpack-0.1.0.jar",
-   "sha512": "8d8be588c917c036b37ac9a4a85164ae2bbb65a6b5e514cafac8484fff20ee321c1c5effb7665e805873eb44e37561cd1d75e6a196f97f808a0524020c2d83e7",
-   "tam": 7492,
-   "url": "mods/hhcpack-0.1.0.jar",
+   "ruta": "mods/hhcpack-0.2.0.jar",
+   "sha512": "ee57c76b862bdeddc00ccb286b432044e74df8d9c44f6cb49d1c13c31b3cced413f0ea708eeb9c5580f4cfb5def2de1332d0f6770ca163415f2e4f6112bfd93d",
+   "tam": 13880,
+   "url": "mods/hhcpack-0.2.0.jar",
    "id": "hhcpack",
    "fijo": true
   },
