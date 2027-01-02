@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "version": 213,
+ "version": 214,
  "minecraft": "1.21.4",
  "fabric": "0.19.3",
  "ficheros": [
@@ -726,10 +726,10 @@
    "fijo": true
   },
   {
-   "ruta": "mods/hhcrocas-1.0.2.jar",
-   "sha512": "60d2574bbf241b443211351560cafd639b50dae1766b83affe34b1d011988ac587db21aea7ddc29e7d5258368be71662b3678a733d5492fd266ceaf7eca62e01",
-   "tam": 24942,
-   "url": "mods/hhcrocas-1.0.2.jar",
+   "ruta": "mods/hhcrocas-1.0.3.jar",
+   "sha512": "51d3e78d7ace8bb6e648040653034c36f718b79b0171e6f63be344599a7db5cb9c497bd0e9012b276be55ff5c933129f834e46c4c3bd7dcf6c0afdb5c202ca9a",
+   "tam": 25476,
+   "url": "mods/hhcrocas-1.0.3.jar",
    "id": "hhcrocas",
    "fijo": true
   },
